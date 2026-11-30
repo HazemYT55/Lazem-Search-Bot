@@ -251,8 +251,8 @@
   "mozilla.org",
   "wikibooks.org"
  ],
- "max_seconds": 600,
- "max_pages": 500,
+ "max_seconds": 3600,
+ "max_pages": 3000,
  "per_host_cap": 12,
  "max_depth": 2,
  "delay_seconds": 1.5,
@@ -276,5 +276,6 @@
   "icloud.com",
   "acesso.gov.br",
   "microsoftonline.com"
- ]
+ ],
+ "workers": 8
 }

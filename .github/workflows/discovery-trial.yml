@@ -3,18 +3,26 @@
 name: Lazem discovery trial (manual, 5 min)
 on:
   workflow_dispatch:
+    inputs:
+      seconds:
+        description: 'Run length in seconds (300 = 5 min). Script refuses over 3600.'
+        default: '300'
 permissions:
   contents: read
 jobs:
   trial:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - name: Tests
         run: python3 test_discover.py
-      - name: Run the trial (stops itself at 300 s)
-        run: python3 discover.py --config discovery.json --out discovery-report.json
+      - name: Run the trial (stops itself at the chosen limit)
+        env:
+          SECONDS_LIMIT: ${{ inputs.seconds }}
+        run: |
+          python3 discover.py --config discovery.json --out discovery-report.json --max-seconds "$SECONDS_LIMIT" | tee discovery-log.txt
+          { echo '```'; sed -n '/=== REPORT SUMMARY/,/=== END SUMMARY/p' discovery-log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: discovery-report

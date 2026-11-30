@@ -1,4 +1,5 @@
-# Manual only (no schedule). Runs the tests, crawls the seeds, commits lsb-index.json if it changed.
+# Manual only (no schedule). Runs the tests, crawls the seeds, commits lsb-index.json if it changed,
+# asks GitHub Pages for a build, then checks the live site serves exactly the committed index.
 
 name: Lazem Search Bot (manual)
 
@@ -6,7 +7,8 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write        # only so the job can commit the index file; nothing else
+  contents: write        # commit the index file
+  pages: write           # ask Pages to rebuild (pushes made with the default token do not reliably do it)
 
 concurrency:
   group: lsb-crawl
@@ -33,3 +35,18 @@ jobs:
             git commit -m "Update search index"
             git push
           fi
+      - name: Ask Pages for a build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: Check the live site serves the committed index
+        run: |
+          want=$(python3 -c "import json;d=json.load(open('lsb-index.json'));print(d['generated'],d['page_count'])")
+          url="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/lsb-index.json"
+          for i in $(seq 1 24); do
+            got=$(curl -fsS "$url?cb=$(date +%s)" | python3 -c "import json,sys;d=json.load(sys.stdin);print(d['generated'],d['page_count'])" || true)
+            echo "try $i: live='$got' committed='$want'"
+            if [ "$got" = "$want" ]; then echo "Live site matches the committed index."; exit 0; fi
+            sleep 10
+          done
+          echo "Live site did not match the committed index within 4 minutes"; exit 1

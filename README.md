@@ -10,3 +10,6 @@ A small, polite crawler and a tiny search page. Python standard library only.
 - `index.json` counters: `seed_count`, `seed_pages`, `discovered_by_links`.
 - Hosted run: Actions tab, "Lazem Search Bot (manual)", Run workflow. Manual only, no schedule.
 - Not included: Google-like ranking, domain guessing, crawling the whole web. Pages built with JavaScript index as thin. DNS rebinding between check and connect is not handled.
+
+## External sites (opt-in, demo)
+`seeds.json` has an `external` list. Each entry needs `urls`, `path_prefix` (only this path may be crawled), `max_pages` (hard cap) and `follow` (false = listed pages only). Results from these hosts are labelled in the UI with attribution, a link to the licence and a note that the snippet is shortened and edited. Demo set (a demo choice, not a topic preference): MDN Learn path (text CC BY-SA 2.5+, cap 15) and 4 named Arabic Wikipedia articles (CC BY-SA 4.0, no link following).

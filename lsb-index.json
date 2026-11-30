@@ -1,6 +1,6 @@
 {
  "bot": "LazemSearchBot/0.1 (+https://github.com/HazemYT55/Lazem-Search-Bot)",
- "generated": "2026-11-30T12:22:20Z",
+ "generated": "2026-11-30T16:56:33Z",
  "seeds": [
   "https://hazemyt55.github.io/Lazem-Browser/",
   "https://hazemyt55.github.io/The-Lazem-IDE/",
@@ -16,12 +16,25 @@
   "https://hazemyt55.github.io/Side-Quest-Arabi/",
   "https://hazemyt55.github.io/Be-A-Dev-By-Hazem/",
   "https://hazemyt55.github.io/Courses-by-Ai-for-free/",
-  "https://hazemyt55.github.io/The-WebLang/"
+  "https://hazemyt55.github.io/The-WebLang/",
+  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started",
+  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript",
+  "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%81%D8%A7_%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA",
+  "https://ar.wikipedia.org/wiki/%D8%A5%D8%AA%D8%B4_%D8%AA%D9%8A_%D8%A5%D9%85_%D8%A5%D9%84",
+  "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A_%D8%A5%D8%B3_%D8%A5%D8%B3",
+  "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B3%D8%B9%D9%88%D8%AF"
  ],
- "seed_count": 15,
- "page_count": 29,
- "seed_pages": 15,
- "discovered_by_links": 14,
+ "seed_count": 22,
+ "page_count": 48,
+ "seed_pages": 22,
+ "discovered_by_links": 26,
+ "external_pages": 19,
+ "domains": [
+  "ar.wikipedia.org",
+  "developer.mozilla.org",
+  "hazemyt55.github.io"
+ ],
  "seeds_not_indexed": [],
  "pages": [
   {
@@ -56,7 +69,7 @@
    "url": "https://hazemyt55.github.io/yawmi/",
    "title": "⚽ يومي - منظّم الطالب الرياضي الذكي",
    "description": "يومي - تطبيق ذكي لتنظيم الوقت اليومي للطالب الرياضي. 114 سورة قرآنية، 18 تمرين، 27 شارة.",
-   "text": "⚽ يومي المميزات 📖 القرآن ⚽ التمارين طريقة الاستخدام عن التطبيق 🚀 ابدأ الآن ⚽ يومي v4.0 منظّم الطالب الرياضي الذكي تطبيق يولّد جدولك اليومي تلقائياً في ثواني — يجمع بين الدراسة، الرياضة، حفظ القرآن، والنوم الكافي. 🚀 ابدأ الآن مجاناً ⬇️ حمّل التطبيق 114 سورة قرآنية 18 تمرين رياضي 27 شارة إنجاز ⬇️ ✨ المميزات إيه اللي في التطبيق؟ كل اللي محتاجه الطالب الرياضي في تطبيق واحد 🎯 توليد جدول ذكي التطبيق يولّد جدولك اليومي تلقائياً في ثواني — يراعي أوقاتك وواجباتك ورياضتك. 📖 القرآن الكريم 114 سورة كاملة مع 10 قراء مشهورين. استمع لكل سورة أو آية على حدة. ⚽ 18 تمرين رياضي مكتبة كاملة من التمارين — رشاقة، قوة عضلية، وتحمل. مخصصة للمدافعين. 🍅 Pomodoro Timer مؤقت تركيز 25 دقيقة + راحة 5 دقائق مع أصوات هادئة (مطر، غابة، أمواج). 🏆 27 شارة إنجاز نظام تحفيز كامل — نقاط، شارات، Streak، ومكافآت أسرية قابلة للتخصيص. 📊 إحصائيات مفصلة تتبع تقدمك مع رسوم بيانية أسبوعية وتقارير شاملة عن أدائك. 🌤️ الطقس الذكي يقرأ حالة الجو ويقترح تمارين منزلية لو الجو مش مناسب للتمرين الخارجي. 😊 الطاقة والمزاج اختر طاقتك اليومية والتطبيق يعدّل صعوبة اليوم تلقائياً. 📴 يعمل بدون إنترنت كل البيانات محفوظة على جهازك — لا يُرفع أي شيء للسيرفر. 📖 القرآن الكريم 114 سورة كاملة استمع للقرآن بصوت 10 قراء مشهورين 📖 افتح القرآن كامل 114 سورة 6,236 آية 10 قراء 30 جزء ⚽ مكتبة التمارين 18 تمرين رياضي مخصصة لمدافعي كرة القدم — رشاقة، قوة، وتحمل 🏃 الرشاقة 6 تمارين سلّم الرشاقة تغيير الاتجاه 180° Zig-Zag 💪 القوة العضلية 6 تمارين قرفصاء بلانك ضغط 🫀 التحمل 6 تمارين جري خفيف قفز الحبل جري متقطع ⚽ افتح مكتبة التمارين 🏆 نظام التحفيز 27 شارة ",
+   "text": "منظّم الطالب الرياضي الذكي تطبيق يولّد جدولك اليومي تلقائياً في ثواني — يجمع بين الدراسة، الرياضة، حفظ القرآن، والنوم الكافي. كل اللي محتاجه الطالب الرياضي في تطبيق واحد التطبيق يولّد جدولك اليومي تلقائياً في ثواني — يراعي أوقاتك وواجباتك ورياضتك. 114 سورة كاملة مع 10 قراء مشهورين. استمع لكل سورة أو آية على حدة. مكتبة كاملة من التمارين — رشاقة، قوة عضلية، وتحمل. مخصصة للمدافعين. مؤقت تركيز 25 دقيقة + راحة 5 دقائق مع أصوات هادئة (مطر، غابة، أمواج). نظام تحفيز كامل — نقاط، شارات، Streak، ومكافآت أسرية قابلة للتخصيص. تتبع تقدمك مع رسوم بيانية أسبوعية وتقارير شاملة عن أدائك. يقرأ حالة الجو ويقترح تمارين منزلية لو الجو مش مناسب للتمرين الخارجي. اختر طاقتك اليومية والتطبيق يعدّل صعوبة اليوم تلقائياً. كل البيانات محفوظة على جهازك — لا يُرفع أي شيء للسيرفر. استمع للقرآن بصوت 10 قراء مشهورين مخصصة لمدافعي كرة القدم — رشاقة، قوة، وتحمل 6 تمارين 6 تمارين 6 تمارين في 5 فئات مختلفة 6 شارات — Streak 5 شارات — Total Points 5 شارات — Pages 6 شارات — Workouts 5 شارات — Special اختار النظام اللي بتستخدمه كل أجهزة أندرويد ~5 MB iPhone و iPad ثم: مشاركة → إضافة للشاشة Windows 10/11 حجم صغير جداً macOS 10.15+ ثم: إضافة للـ Dock Ubuntu, Fedora, إلخ يشتغل مباشرة أي متصفح حديث بدون تثبيت أيوة، التطبيق مجاني بالكامل ومفتوح المصدر. مفيش إعلانات ومفيش اشتراكات. كل بياناتك محفوظة على جهازك فقط (localStorage). مفيش أي رفع للسيرفر. أيوة، بعد أول تحميل التطبيق يشتغل offline بالكامل. الاستثناء الوحيد هو الطقس والقرآن (أول تحميل). أيوة، 114 سورة كاملة مع 10 قراء مشهورين. استمع لكل سورة أو آية على حدة. من صفح",
    "found": "seed"
   },
   {
@@ -98,7 +111,7 @@
    "url": "https://hazemyt55.github.io/RoadMap/",
    "title": "RoadMap - build your programming learning plan",
    "description": "Choose from 100 programming languages, answer a few questions, and get a personalized learning roadmap you can edit and track. Free and local-first.",
-   "text": "Skip to content Road Map Home Languages RoadMap is a free, open-source learning planner. Roadmaps are generated locally from a curated catalog - no account and no AI service. Progress is stored only in this browser's local storage; clearing browser data deletes it.",
+   "text": "RoadMap is a free, open-source learning planner. Roadmaps are generated locally from a curated catalog - no account and no AI service. Progress is stored only in this browser's local storage; clearing browser data deletes it.",
    "found": "seed"
   },
   {
@@ -112,49 +125,126 @@
    "url": "https://hazemyt55.github.io/Be-A-Dev-By-Hazem/",
    "title": "Be a dev by Hazem",
    "description": "",
-   "text": "Be a dev by Hazem One place to find every project we made, and what each one is for. Every project below has a plain explanation and an honest status, so you can tell what you can open today. Search projects Logo is a placeholder. Statuses checked .",
+   "text": "One place to find every project we made, and what each one is for. Every project below has a plain explanation and an honest status, so you can tell what you can open today. Logo is a placeholder. Statuses checked .",
    "found": "seed"
   },
   {
    "url": "https://hazemyt55.github.io/Courses-by-Ai-for-free/",
    "title": "Courses By AI For Free",
    "description": "Browse 100 programming languages and follow beginner lesson outlines. Only a few lessons have videos so far.",
-   "text": "Skip to content Courses By AI For Free Home Catalog Saved & progress Educational outlines only. Only 6 lessons have short automated slideshow videos; no AI video generation is connected. Progress and bookmarks are stored in this browser only.",
+   "text": "Educational outlines only. Only 6 lessons have short automated slideshow videos; no AI video generation is connected. Progress and bookmarks are stored in this browser only.",
    "found": "seed"
   },
   {
    "url": "https://hazemyt55.github.io/The-WebLang/",
    "title": "WebLang · BTW · STW · MTWC",
    "description": "",
-   "text": "Web Lang Home Docs IDE Creator BTW · STW · MTWC The web, rewritten in 3 simple files WebLang replaces HTML, CSS and JavaScript with three clean, readable file types you can learn in minutes. Try the IDE Read the Docs Three files. That's the whole language. Each one does the job of a classic web technology, with a fraction of the syntax. 📄 BTW replaces HTML Structure and content. Headings, buttons, forms, layouts and media in short, readable lines. .btw 🎨 STW replaces CSS Styling with short property tags. [bg:black] instead of background-color: black . .stw ⚡ MTWC replaces JavaScript Logic and interactivity. Events, variables and actions in plain words: inclick btn: .mtwc A full interactive page, in 3 tiny files This is real WebLang. Paste it into the IDE and press Run, or open the files with Open files. page.btw link web.stw link web.mtwc title : My App t.1 \"Welcome\" [id:1] btn \"Dark Mode\" [id:2] web.stw body([t.a:center], [f.f:Arial], [c:white], [bg:#11142a]) btn([bg:#7c5cff], [c:white],[p:12px], [b.r:8px]) web.mtwc btn.id = 2 , connect to 'page.btw' : action(Dark) inclick btn: if (Dark) == true: (Dark) == false theme light else (Dark) == true theme dark WebLang v1.1 · Experimental prototype · Made by Hazem · GitHub",
+   "text": "WebLang replaces HTML, CSS and JavaScript with three clean, readable file types you can learn in minutes. Each one does the job of a classic web technology, with a fraction of the syntax. Structure and content. Headings, buttons, forms, layouts and media in short, readable lines. Styling with short property tags. [bg:black] instead of background-color: black . Logic and interactivity. Events, variables and actions in plain words: inclick btn: This is real WebLang. Paste it into the IDE and press Run, or open the files with Open files.",
+   "found": "seed"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Basic HTML syntax - Learn web development | MDN",
+   "description": "In this article, we cover the fundamentals of HTML, including terminology, syntax, and structure. Along the way, you'll complete some interactive challenges to become familiar with writing basic HTML.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better In this article, we cover the fundamentals of HTML, including terminology, syntax, and structure. Along the way, you'll complete some interactive challenges to become familiar with writing basic HTML. HTML (HyperText Markup Language) is a markup language that tells web browsers how to structure the web pages you visit. HTML consists of a series of elements , which you use to enclose, wrap, or mark up different parts of content to make it appear or act in a certain way. The enclosing tags can make content into a hyperlink to link to another page, italicize words, and so on. For example, consider the following line of text: We could specify that this text is a paragraph by enclosing it in paragraph ( <p> ) tags: Or, we could specify that this text is a top-level heading by enclosing it in <h1> tags: HTML lives inside text files called HTML documents , or just documents , with a .html file extension. Where previously we've talked about web pages, an HTML document contains the web page's content and specifies its structure. The most common HTML file you'll encounter is index.html , which is generally used to contain a website's home page content. It's also common to see subfolders containing their own index.html files, so a website can have multiple index files in different places. Note: Tags",
+   "found": "seed"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Getting started with CSS - Learn web development | MDN",
+   "description": "In this article, we will get you to take a simple HTML document and apply CSS to it, learning some practical details of the language along the way. We will also review some additional CSS syntax features you've not looked at yet.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better In this article, we will get you to take a simple HTML document and apply CSS to it, learning some practical details of the language along the way. We will also review some additional CSS syntax features you've not looked at yet. Our starting point is an HTML document. You can copy the code from below if you want to work on your own computer. Save the code below as index.html in a folder on your machine. This renders like so: Note: If you are reading this on a device or an environment where you can't easily create files, then don't worry — click the \"Play\" button in the live sample above to open it in the MDN Playground. There, you can edit the CSS & HTML code as instructed further down and see the combined results live. The very first thing we need to do is to tell the HTML document that we have some CSS rules we want it to use. There are three different ways to apply CSS to an HTML document that you'll commonly come across — external stylesheets, internal stylesheets, and inline styles. Let's look at these now. If you are working through this article using the MDN Playground, you won't be able to follow the steps detailed in this section in the same way as people writing the code on their local computers. This is because MDN Playground handles adding the CSS to the HTML implicitly in th",
+   "found": "seed"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "What is JavaScript? - Learn web development | MDN",
+   "description": "Welcome to the MDN beginner's JavaScript course!\nIn this article we will look at JavaScript from a high level, answering questions such as \"What is it?\" and \"What can you do with it?\", and making sure you are comfortable with JavaScript's purpose.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better Welcome to the MDN beginner's JavaScript course! In this article we will look at JavaScript from a high level, answering questions such as \"What is it?\" and \"What can you do with it?\", and making sure you are comfortable with JavaScript's purpose. JavaScript is a scripting or programming language that allows you to implement complex features on web pages — every time a web page does more than just sit there and display static information for you to look at — displaying timely content updates, interactive maps, animated 2D/3D graphics, scrolling video jukeboxes, etc. — you can bet that JavaScript is probably involved. It is the third layer of the layer cake of standard web technologies, two of which ( HTML and CSS ) we have covered in much more detail in other parts of the Learning Area. The three layers build on top of one another nicely. Let's take a button as an example. We can mark it up using HTML to give it structure and purpose: Then we can add some CSS into the mix to get it looking nice: And finally, we can add some JavaScript to implement dynamic behavior: Try clicking on the text label, entering a name into the dialog box that opens, and pressing the OK button. JavaScript can do a lot more than that — let's explore what in more detail. Note: Before moving on, why not jump in and",
+   "found": "seed"
+  },
+  {
+   "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%81%D8%A7_%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA",
+   "external": true,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Wikipedia contributors",
+   "title": "جافا سكريبت - ويكيبيديا",
+   "description": "",
+   "text": "هذه نسخة متحقق منها من هذه الصفحة المستوى منظورة تعديل - تعديل مصدري - تعديل ويكي بيانات جافا سكرِبت ، واختصارُها المعروف: \" JS\" ( الإنجليزية : JavaScript ) هي لغةُ برمجة ، عالية المستوى ، تُستخدم غالباً لكتابة نصوص برمجية ديناميكية تعمل على جانب العميل في صفحات الويب. [ 4 ] [ 5 ] [ 6 ] تطورها الآن لَجنة TC39 التي تديرها منظمة ECMA للمعايير. [ 7 ] بدأت لغةً للمبرمجين الهواة وغير المحترفين، ولكن التفتَتْ إليها الأنظار، فازداد المحترفون بها اهتمامًا؛ لِمَا أحدثَتْ من جديد التِقْنِيَّات: كانتشار أَجَكْس التي سرَّعتْ التفاعل بين الخادوم والعميل. وكذلك في تطوير صَفَحات وِب متفاعلة، و تطبيقات الويب ، ومنها الألعاب. وهي في جُلِّ المواقع، تكاد تدعمها المتصفحات جَمْعاء بلا إضافات. في عام 1993، أصدر المركز الوطني لتطبيقات الحوسبة الفائقة (NCSA)، وهي وحدة تابعة لجامعة إلينوي في إربانا-شامبين ، NCSA Mosaic ، أول متصفح ويب رسومي شائع، والذي لعب دورًا مهمًا في توسيع نمو الشبكة العالمية الناشئة الويب خارج مكانة NeXTSTEP حيث تشكل الشبكة العنكبونية قبل ثلاث سنوات. في عام 1994، تأسست شركة تدعى Mosaic Communications في ماونتن فيو، كاليفورنيا ووظفت العديد من مؤلفي NCSA Mosaic الأصليين لإنشاء Mosaic Netscape . ومع ذلك، فقد تعمدت عدم مشاركة رمز مع NCSA Mosaic. الاسم الرمزي الداخلي لمتصفح الشركة هو Mozilla ، وهو رمز لـ \"Mosaic and Godzilla\". [ 8 ] تم إصدار الإصدار الأول من مستعرض الويب، Mosaic Netscape 0.9، في أواخر عام 1994 خلال أربعة أشهر، استحوذت بالفعل على ثلاثة أرباع سوق المتصفح وأصبحت متصفح الويب الرئيسي للتسعينات. لتجنب مشاكل ملكية العلامة التجارية مع NCSA، تمت إعادة تسمية المستعرض لاحقًا في",
+   "found": "seed"
+  },
+  {
+   "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%AA%D8%B4_%D8%AA%D9%8A_%D8%A5%D9%85_%D8%A5%D9%84",
+   "external": true,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Wikipedia contributors",
+   "title": "لغة تأشير النص الترابطي - ويكيبيديا",
+   "description": "",
+   "text": "تعديل - تعديل مصدري - تعديل ويكي بيانات لغة تأشير النص الترابطي [ 2 ] ( الإنجليزية : HyperText Markup Language ) (اختصار HTML )، هي لغة توصيف تستخدم في إنشاء وتصميم صفحات ومواقع الويب ، وتعتبر هذه اللّغة من أقدم اللّغات وأوسعها استخداما في تصميم صفحات الويب. HTML هيكل صفحة الويب وتعطي متصفّح الإنترنت وصفا لكيفيّة عرضه لمحتوياتها، يمكن أن تساعده تقنيات مثل أوراق الأنماط المتتالية (CSS) ولغات البرمجة النصية مثل جافا سكريبت تستقبل متصفحات الويب مستندات HTML من خادم الويب أو من نظام الملفات وتعرضها، ووظيفة لغة HTML هي وصف بنية صفحات الويب هيكليًا. العناصر في HTML هي اللبنة الأساسية لبناء مستندات HTML، إذ نستطيع عبرها إضافة الصور والكائنات التفاعلية مثل النماذج أو ملفات الفيديو والصوت؛ وتستطيع أيضًا إنشاء مستندات منظمة عبر استخدام وسوم للتصريح عن الفقرات والعناوين والروابط والاقتباسات والجداول وغيرها. يمكن للغة HTML أن تُضمِّن برامجَ مكتوبةٍ بلغات مثل جافا سكريبت لتعديل سلوك ومحتوى صفحات الويب؛ وإضافة شيفرات أوراق الأنماط المتتالية CSS تؤدي إلى تعريف شكل وتخطيط المحتوى. في عام 1980، قام الفيزيائي تيم بيرنرز لي والذي كان عاملاً في المؤسسة الأوروبية للأبحاث النووية سيرن باقتراح وإعداد نموذج بدئي لنظام يمكن باحثي سيرن من استخدام ومشاركة المستندات. وفي عام 1989 قام بكتابة مذكرة [ 3 ] يقترح فيها نظام نص فائق hypertext مبني على الإنترنت، وقام بوصف لغة HTML وبكتابة برامج المزود والمتصفح في أواخر عام 1990. كان أول وصف للجمهور من الاتش تي ام ال وثيقة تسمى علامات الاتش تي ام ال ذكر لأول مرة على شبكة الإنترنت عن طريق بيرنرز لي في أواخر عام 1991. فهو يصف 18 من العناصر الأولى التي تتألف منها، ",
+   "found": "seed"
+  },
+  {
+   "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A_%D8%A5%D8%B3_%D8%A5%D8%B3",
+   "external": true,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Wikipedia contributors",
+   "title": "أوراق الأنماط المتتالية - ويكيبيديا",
+   "description": "",
+   "text": "تعديل - تعديل مصدري - تعديل ويكي بيانات صفحات التنسيق النمطية ( الإنجليزية : Cascading Style Sheets ) اختصارًا: سي إس إس ( الإنجليزية : CSS )؛ هي لغة تنسيق لصفحات الويب تهتم بشكل وتصميم المواقع، صممت خصيصا لفصل التنسيق (الألوان - الخطوط - الأزرار....) عن محتوى المستند المكتوب (بلغة مثلا لغة توصيف النص الفائق ( الإنجليزية : HTML )) وينطبق ذلك على الألوان والخطوط والصور والخلفيات التي تستخدم في الصفحات، بمرونة وسهولة تامة. هذه التقنية تعنى بالمظهر الكلي لصفحات مواقع الويب من ألوان وصور وغيره. ويمكن إضافته للصفحة بعدة طرق أفضلها التضمين الخارجي بكتابة شفرة السي إس إس في ملف منفصل. وقد تم تطويرها لتصل حاليا إلى سي إس إس 3 والذي أضيف إليه عدة إضافات لم تكن متاحة في الإصدار السابق وكان إنجازها يتم فقط بـجي كويري . أطلقها مجلس وب رابطة الشبكة العالمية ، كمواصفة قياسية لتوصيف مظهر وثائق وب من محددات للخطوط والألوان والتنسيق. تهدف تقنية سي إس إس إلى فصل محتوى الصفحات عن مظهرها بحيث يعطي عدة مكاسب: تتألف هذه الشيفرة من مجموعة من القواعد ( الإنجليزية : rules )، والتي تتألف بدورها من مُحدِّد ( الإنجليزية : selector ) ثم قائمة بالخاصيات والقيم المُسنَدة إليها. فمثلًا لو أردنا تحديد جميع الفقرات (العنصر <p> ) في مستند HTML وتحويل لونها إلى الأحمر (عبر الخاصية color ) فسنكتب الشيفرة الآتية: شفرة السي إس إس هي مجموعة من التعريفات لكل عنصر، وبالتالي يمكن أن يكون لدينا 100 تعريف لـ 100 عنصر وهكذا كل تعريف يبدأ باسم أو بتعريف العنصر (كـ id أو class العنصر) فمثلا لنأخذ العنصر div الذي يكتب بإتش تي إم إل كـ : سنقوم بإعطاء هذا العنصر لونا أزرق، كما نرى بالأعلى أن عنصر ديف تم تعيين المعرف ( id ) ب‍",
+   "found": "seed"
+  },
+  {
+   "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B3%D8%B9%D9%88%D8%AF",
+   "external": true,
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "Wikipedia contributors",
+   "title": "جامعة الملك سعود - ويكيبيديا",
+   "description": "",
+   "text": "جامعة الملك سعود هي مؤسسة أكاديمية مستقلة غير هادفة للربح، تقع تحت مظلة الهيئة الملكية لمدينة الرياض . افتُتِحَت في يوم 14 ربيع الثاني 1377 هـ / 6 نوفمبر 1957 ، وتعتبر ثاني جامعة تأسست في المملكة العربية السعودية بعد جامعة أم القرى ، وكان ذلك عندما أمر الملك عبد العزيز آل سعود بتأسيس كلية الشريعة بمكة عام 1369 هـ لتصبح أولى المؤسسات التعليمية الجامعية قياما في المملكة العربية السعودية . غُيِّر اسمها إلى جامعة الرياض في عهد الملك فيصل بن عبد العزيز ، وأعيد تسميتها بجامعة الملك سعود في عهد الملك خالد بن عبد العزيز والذي رأى أثناء رعايته لأحد حفلاتها الختامية إعادة اسمها الأول فكان ذلك. جامعة الملك سعود هي ثاني أكبر جامعة بالعالم من حيث المساحة، وقد خصصت حكومة المملكة العربية السعودية لهذه الجامعة ما يعادل 1% من ميزانية الدولة سنوياً. [ 1 ] كانت بداية تاريخ إنشاء الجامعة بعد مضي ثلاث سنوات على إنشاء أول وزارة للمعارف عندما صرح الملك فهد بن عبد العزيز (وزير المعارف آنذاك) في عام 1376 هـ إن وزارة المعارف تفكر جديًا في إخراج الجامعة السعودية إلى حيز التنفيذ، وبعد ذلك بعام تقريبا أُنشِأت أول جامعة في المملكة العربية السعودية ، وذلك بصدور المرسوم الملكي رقم 17 في الحادي والعشرين من ربيع الآخر عام 1377 هـ حيث نص بإنشاء جامعة الملك سعود [ 2 ] ، وفيه: كما صدر مع هذا المرسوم الملكي مرسومان ملكيان آخران، أحدهما برقم 18 والآخر برقم 19 في الحادي والعشرين من شهر ربيع الثاني عام 1377 هـ يقضي الأول بإنشاء كلية للآداب، بينما يقضي الثاني بإنشاء كلية للعلوم، وقد بدأت الدراسة في الجامعة بافتتاح كلية الآداب عام 1378 هـ ، وفي عام 1380 هـ صدر المرسوم الملكي رقم (112) المتضمن الموافقة على نظام جامعة ا",
    "found": "seed"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/quran.html",
    "title": "📖 القرآن الكريم - يومي",
    "description": "القرآن الكريم - 114 سورة كاملة مع التلاوة",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية القرآن 📖 القرآن الكريم 114 سورة كاملة — للقراءة والاستماع، مع 10 قراء مشهورين 📚 114 سورة 📖 6,236 آية 🎙️ 10 قراء 🕌 30 جزء 🔍 📚 الكل 0 🕋 مكية 0 🕌 مدنية 0 ⚡ قصيرة 0 جاري تحميل قائمة السور... 🎙️ القراء المتاحون اختر قارئك المفضل — هيُستخدم في تشغيل السور والآيات × — ▶️ استمع للسورة كاملة بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ جاري تحميل السورة... ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License 📖 مصدر النص القرآني: quran-json",
+   "text": "114 سورة كاملة — للقراءة والاستماع، مع 10 قراء مشهورين جاري تحميل قائمة السور... اختر قارئك المفضل — هيُستخدم في تشغيل السور والآيات جاري تحميل السورة... منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License 📖 مصدر النص القرآني: quran-json",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/workouts.html",
    "title": "⚽ مكتبة التمارين - يومي",
    "description": "مكتبة التمارين الرياضية - 18 تمرين مخصص لمدافعي كرة القدم",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 ابدأ الآن الرئيسية التمارين ⚽ مكتبة التمارين 18 تمرين مخصص لمدافعي كرة القدم — رشاقة، قوة، وتحمل ⚽ 18 تمرين 🏃 6 رشاقة 💪 6 قوة 🫀 6 تحمل 🏃 الرشاقة 6 💪 القوة العضلية 6 🫀 التحمل 6 جاري تحميل التمارين... × ⚽ — ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
+   "text": "18 تمرين مخصص لمدافعي كرة القدم — رشاقة، قوة، وتحمل جاري تحميل التمارين... منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/how_to_use.html",
    "title": "📚 طريقة الاستخدام - يومي",
    "description": "طريقة استخدام تطبيق يومي - دليل شامل خطوة بخطوة",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية طريقة الاستخدام 📚 طريقة الاستخدام دليل شامل خطوة بخطوة — من التثبيت لحد الاحتراف 🧭 اذهب مباشرة إلى 📥 التثبيت 🚀 أول مرة 📅 توليد الجدول ✅ المهام 🍅 Pomodoro ⚽ التمارين 📖 القرآن 🏆 الشارات 💡 نصائح ❓ أسئلة 1 📥 تثبيت التطبيق اختر الطريقة المناسبة لجهازك عندك 4 طرق لتثبيت يومي على جهازك: 🤖 Android: حمّل ملف APK من صفحة التحميل، وافق على \"تثبيت من مصادر غير معروفة\"، واضغط تثبيت. 🍎 iPhone / iPad: افتح الرابط من Safari، اضغط زر المشاركة 📤، اختر \"إضافة إلى الشاشة الرئيسية\". 💻 Windows: حمّل ملف HTA، دوس عليه مرتين. أو استخدم Chrome لـ \"تثبيت التطبيق\". 🐧 Linux / macOS: افتح الرابط في المتصفح — التطبيق يعمل مباشرة بدون تثبيت. 💡 نصيحة: لو تستخدم Android، النسخة APK هي الأفضل — تعمل بدون إنترنت وتشتغل من أيقونة على الشاشة الرئيسية. 2 🚀 أول تشغيل للتطبيق املأ بياناتك الأساسية أول ما تفتح التطبيق، املأ البيانات دي: بياناتك الشخصية: الاسم (مثلاً: أحمد) العمر (الافتراضي 13) الجنس (ولد / بنت) الطول والوزن (اختياري — لحساب السعرات) أوقاتك اليومية: 🕐 وقت الاستيقاظ (مثلاً: 6:00 ص) 🏫 وقت الذهاب للمدرسة (7:00 ص) 🏠 وقت العودة من المدرسة (2:30 م) طاقتك اليومية: اختر أحد 3 مستويات: 💪 عالية — يوم مكثف 🙂 متوسطة — يوم عادي 😴 منخفضة — يوم خفيف ✨ مهم: البيانات تُحفظ تلقائياً. مش محتاج تعمل Save يدوي. 3 📅 توليد الجدول اليومي السحر كله هنا ✨ بعد ما تملأ البيانات، اضغط الزر الأخضر \"🎯 ولّد جدولي الآن\" . هيتم توليد جدول كامل لك يشمل: 🌅 الاستيقاظ والفجر — 15 دقيقة 📖 الحفظ القرآني — حسب عدد الصفحات 🍳 الفطور والاستعداد 🏫 المدرسة — حسب أ",
+   "text": "دليل شامل خطوة بخطوة — من التثبيت لحد الاحتراف عندك 4 طرق لتثبيت يومي على جهازك: أول ما تفتح التطبيق، املأ البيانات دي: بعد ما تملأ البيانات، اضغط الزر الأخضر \"🎯 ولّد جدولي الآن\" . هيتم توليد جدول كامل لك يشمل: كل مهمة في الجدول عندها دائرة ✓ على اليمين. لما تخلص المهمة: المهام الحالية: لو الوقت الحقيقي داخل في وقت مهمة، هتظهر بإطار أخضر وحركة نبض . المهمة الحالية: في الأعلى، هتلاقي بانر أخضر يبيّن المهمة الحالية + عدّاد تنازلي. على أي مهمة دراسة أو قرآن ، هتلاقي زر صغير 🍅 ابدأ Pomodoro . لما تدوس عليه: أصوات هادئة للتركيز: من التبويب السفلي، اضغط \"⚽ التمارين\" . هتلاقي 3 فئات: اضغط على أي تمرين لتشوف: المؤقت السريع: في الأعلى، هتلاقي 6 مؤقتات جاهزة: 30 ثانية، 1، 2، 3، 5، 10 دقائق. من التبويب السفلي، اضغط \"📖 القرآن\" . اللي تقدر تعمله: القراء المتاحون: من التبويب السفلي، اضغط \"📊 إحصائيات\" . نظام النقاط: فئات الشارات (27): المكافآت الأسرية: تقدر تضيف مكافآت مخصصة بالاتفاق مع أهلك. الصباح: المذاكرة: الرياضة: العصر والمساء: قبل النوم: دلوقتي إنت عارف كل حاجة عن التطبيق. الوقت مناسب إنك تبدأ تنظّم يومك وتشوف الفرق بنفسك! منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/about.html",
    "title": "ℹ️ عن التطبيق - يومي",
    "description": "عن تطبيق يومي - المطور، الرؤية، الخصوصية، والترخيص",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية عن التطبيق ℹ️ عن التطبيق تعرف على يومي — القصة، الرؤية، المطوّر، الخصوصية، والترخيص 📑 محتويات الصفحة القصة الرؤية المطور التقنيات التطوير الخصوصية الشروط الترخيص التواصل 📖 قصة يومي كل حاجة بدأت من مشكلة حقيقية. طالب في 13 سنة، مدافع في فريق كرة قدم، وحافظ للقرآن — بس اليوم مكنش كفاية. المدرسة، الواجبات، التدريب، الحفظ، والراحة... اليوم بيجري وبيخلص من غير ما تحقق أي حاجة حقيقية. كنت بصحى الصبح وأقعد أفكر: \"أبدأ بإيه؟ المذاكرة؟ التمرين؟ ولا الحفظ؟\" وبعدين أكتشف إن اليوم خلص وأنا ضيعت الوقت في التفكير نفسه! كان محتاج حد ينظملي اليوم تلقائياً — فقررت أعمل التطبيق بنفسي. — حازم، مطوّر التطبيق يومي مش مجرد تطبيق تنظيم وقت. هو حل عملي لمشكلة حقيقية بيعيشها كل طالب رياضي في سن المراهقة. تطبيق بيفهم طبيعة حياتك، بيولّد جدول متوازن، وبيساعدك تكمّل على المدى الطويل. 🎯 رؤيتنا نساعد كل طالب رياضي في العالم العربي ينظم يومه بذكاء، ويوازن بين الدراسة والرياضة والقرآن والحياة — عشان يبقى بطل في كل حاجة، مش في حاجة واحدة بس. 👨‍💻 عن المطوّر 👦 حازم (Hazem) 13 سنة · مدافع كرة قدم · طالب · مبرمج ناشئ 💪 🐙 GitHub 🎮 itch.io ⚽ المشروع أنا طالب في الثالثة عشر، بلعب كرة قدم في مركز الدفاع، وحابب البرمجة. بدأت أتعلم HTML و CSS و JavaScript من سن 11، وده أول مشروع كامل بحس بيه بالفخر. عملت التطبيق ده عشان أساعد نفسي أولاً، وبعدين كل زمايلي وأصحابي في المدرسة والنادي. حلمي إن كل طالب رياضي عربي يلاقي تطبيق يفهمه ويخدمه. 🛠️ التقنيات المستخدمة التطبيق مبني بالكامل بتقنيات الويب الحديثة — بدون أي مكتبات خارجية ثقيلة، وبدون تع",
+   "text": "تعرف على يومي — القصة، الرؤية، المطوّر، الخصوصية، والترخيص كل حاجة بدأت من مشكلة حقيقية. طالب في 13 سنة، مدافع في فريق كرة قدم، وحافظ للقرآن — بس اليوم مكنش كفاية. المدرسة، الواجبات، التدريب، الحفظ، والراحة... اليوم بيجري وبيخلص من غير ما تحقق أي حاجة حقيقية. كنت بصحى الصبح وأقعد أفكر: \"أبدأ بإيه؟ المذاكرة؟ التمرين؟ ولا الحفظ؟\" وبعدين أكتشف إن اليوم خلص وأنا ضيعت الوقت في التفكير نفسه! كان محتاج حد ينظملي اليوم تلقائياً — فقررت أعمل التطبيق بنفسي. يومي مش مجرد تطبيق تنظيم وقت. هو حل عملي لمشكلة حقيقية بيعيشها كل طالب رياضي في سن المراهقة. تطبيق بيفهم طبيعة حياتك، بيولّد جدول متوازن، وبيساعدك تكمّل على المدى الطويل. نساعد كل طالب رياضي في العالم العربي ينظم يومه بذكاء، ويوازن بين الدراسة والرياضة والقرآن والحياة — عشان يبقى بطل في كل حاجة، مش في حاجة واحدة بس. أنا طالب في الثالثة عشر، بلعب كرة قدم في مركز الدفاع، وحابب البرمجة. بدأت أتعلم HTML و CSS و JavaScript من سن 11، وده أول مشروع كامل بحس بيه بالفخر. عملت التطبيق ده عشان أساعد نفسي أولاً، وبعدين كل زمايلي وأصحابي في المدرسة والنادي. حلمي إن كل طالب رياضي عربي يلاقي تطبيق يفهمه ويخدمه. التطبيق مبني بالكامل بتقنيات الويب الحديثة — بدون أي مكتبات خارجية ثقيلة، وبدون تعقيد. هدفنا الأداء والسرعة والبساطة. خصوصيتك أولويتنا. التطبيق مصمم بحيث تكون كل بياناتك محفوظة على جهازك فقط، بدون أي رفع للسيرفر أو تتبع أو إعلانات. الاستثناءات البسيطة: • الطقس: نرسل موقعك التقريبي لـ Open-Meteo API لجلب حالة الجو. الموقع اختياري وتقدر ترفضه. • القرآن: لما تفتح سورة، يتم تحميلها من CDN. بعد أول تحميل، بتحفظ في الكاش لمدة 30 يوم. باستخدامك لت",
    "found": "link"
   },
   {
@@ -168,63 +258,195 @@
    "url": "https://hazemyt55.github.io/yawmi/html/github.html",
    "title": "🐙 GitHub - يومي",
    "description": "مشروع يومي مفتوح المصدر على GitHub - ساهم في التطوير",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية GitHub 🐙 المشروع على GitHub مفتوح المصدر · مجاني · مرحّب بالمساهمات 📁 yawmi by HazemYT55 ⚽ منظّم الطالب الرياضي الذكي — تطبيق PWA لتوليد جدول يومي متوازن، مع 18 تمرين رياضي، 27 شارة، القرآن كامل، وكل اللي محتاجه الطالب الرياضي. ⭐ — Stars 🍴 — Forks 🐛 — Issues 📜 MIT License ⭐ Star على GitHub 🍴 Fork المشروع 🐛 الإبلاغ عن مشكلة 📄 — ملف 💻 — سطر كود 🎯 v4.0 الإصدار 🌍 AR اللغة 🚀 ابدأ بسرعة لتشغيل المشروع محلياً على جهازك، اتبع الخطوات البسيطة دي: Terminal 📋 نسخ # 1. استنسخ المشروع git clone https://github.com/HazemYT55/yawmi.git # 2. ادخل للمجلد cd yawmi # 3. شغّل سيرفر محلي python -m http.server 8000 # 4. افتح المتصفح على # http://localhost:8000 Alternative (Python API Server) 📋 نسخ # لتشغيل Flask API Server pip install flask flask-cors cd py python api.py # السيرفر على http://localhost:5000 🤝 كيف تساهم؟ المشروع مفتوح للمساهمات! سواء كنت مطور، مصمم، أو حتى عندك اقتراح — كل مساهمة مرحّب بها. 1. Fork المشروع اضغط زر \"Fork\" في أعلى صفحة GitHub لإنشاء نسخة خاصة بك 2. استنسخ نسختك git clone https://github.com/YOUR-USERNAME/yawmi.git 3. أنشئ فرع جديد git checkout -b feature/amazing-feature 4. اعمل التعديلات و Commit git commit -m 'أضفت ميزة رائعة' 5. ارفع الفرع git push origin feature/amazing-feature 6. افتح Pull Request ارجع لـ GitHub وافتح PR — هنراجعه في أقرب وقت Git Workflow 📋 نسخ # خطوات Git الكاملة git checkout -b feature/amazing-feature git add . git commit -m \"إضافة ميزة جديدة\" git push origin featur",
+   "text": "مفتوح المصدر · مجاني · مرحّب بالمساهمات ⚽ منظّم الطالب الرياضي الذكي — تطبيق PWA لتوليد جدول يومي متوازن، مع 18 تمرين رياضي، 27 شارة، القرآن كامل، وكل اللي محتاجه الطالب الرياضي. لتشغيل المشروع محلياً على جهازك، اتبع الخطوات البسيطة دي: المشروع مفتوح للمساهمات! سواء كنت مطور، مصمم، أو حتى عندك اقتراح — كل مساهمة مرحّب بها. اضغط زر \"Fork\" في أعلى صفحة GitHub لإنشاء نسخة خاصة بك git clone https://github.com/YOUR-USERNAME/yawmi.git git checkout -b feature/amazing-feature git commit -m 'أضفت ميزة رائعة' git push origin feature/amazing-feature ارجع لـ GitHub وافتح PR — هنراجعه في أقرب وقت لو لقيت مشكلة أو عندك اقتراح، اختر النوع المناسب: حاجة مش شغالة صح عندك فكرة جديدة استفسار عن المشروع ⚠️ قبل ما تفتح Issue: شوف خطة تطوير المشروع على المدى القريب والبعيد: سواء كنت مطور، أو عندك فكرة، أو حتى عايز تجرب التطبيق — كل حاجة موجودة على GitHub منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/app.html",
    "title": "⚽ يومي - التطبيق",
    "description": "يومي - تطبيق تنظيم الوقت للطالب الرياضي",
-   "text": "⚽ يومي v4.0 منظّم الطالب الرياضي الذكي 🏠 🔊 🌙 ⚙️ 🔥 0 يوم ⭐ 0 نقطة 🏖️ يوم إجازة 🌤️ جاري التحميل... 👦 أهلاً بطل! 13 سنة ✏️ 🏖️ وضع اليوم 🏖️ يوم إجازة (بدون مدرسة) عند تفعيله: يُلغى وقت المدرسة، ويزيد وقت الرياضة والترفيه والحفظ. 😊 طاقتك اليوم التطبيق سيعدّل صعوبة اليوم حسب طاقتك. 💪 عالية 🙂 متوسطة 😴 منخفضة 🌅 أوقاتك اليومية وقت الاستيقاظ وقت الذهاب للمدرسة وقت العودة من المدرسة 📚 الواجبات المدرسية ➕ إضافة واجب جديد 📖 الحفظ القرآني 📌 مراجعة قريبة 📖 مراجعة قديمة 🆕 حفظ جديد 📖 افتح القرآن الكريم ⚽ الرياضة والتدريب وقت التدريب الرياضي مدة التدريب (دقائق) نوع التمرين اليومي 🏃 رشاقة وتغيير اتجاه 🦘 قفز ورأسيات 💪 لياقة بدنية 🛡️ تمركز دفاعي 😌 راحة واستشفاء ⚽ افتح مكتبة التمارين 🎯 ولّد جدولي الآن 📊 تقدم اليوم 0% 0 من 0 مهمة مكتملة 🤖 تعديل طارئ (تأخرت / ظرف مفاجئ) 🔄 تعديل البيانات 🌅 بداية يوم جديد 0 🔥 أيام متتالية 0 ⭐ نقاط 0 ✅ مهام مكتملة 0 📖 صفحات قرآن 🏆 الإنجازات 🎁 مكافآت عائلية ➕ إضافة مكافأة 📈 آخر 7 أيام 📤 مشاركة إنجازي 🗑️ حذف كل البيانات 📱 تحميل التطبيق حمّل نسخة من التطبيق تشتغل على تليفونك أو كمبيوترك. 🤖 Android يعمل على كل أجهزة أندرويد ⬇️ تحميل APK الحجم: ~5 MB · بدون إعلانات 💻 Windows Windows 10/11 ⬇️ تحميل HTA 📖 طريقة التثبيت 🤖 على أندرويد: حمّل ملف yawmi.apk افتح الملف من مدير الملفات اسمح بـ \"تثبيت من مصادر غير معروفة\" اضغط تثبيت افتح التطبيق واستمتع 🎉 💻 على ويندوز: حمّل ملف app.hta دوس عليه مرتين هيفتح كتطبيق عادي 🎉 ✏️ الإدخال 📅 الجدول ⚽ التمارين 📖 القرآن 📊 إحصائيات 🍅 وقت التركيز 25:00 ⏸️ إيقاف ✖️ إغلاق 🔇 صامت 🌧️ مطر 🌲 غابة 🌊 أمواج 🎉 حسناً",
+   "text": "منظّم الطالب الرياضي الذكي عند تفعيله: يُلغى وقت المدرسة، ويزيد وقت الرياضة والترفيه والحفظ. التطبيق سيعدّل صعوبة اليوم حسب طاقتك. حمّل نسخة من التطبيق تشتغل على تليفونك أو كمبيوترك. الحجم: ~5 MB · بدون إعلانات",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/features.html",
    "title": "✨ المميزات - يومي",
    "description": "مميزات تطبيق يومي - منظّم الطالب الرياضي الذكي",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية المميزات ✨ كل المميزات اكتشف كل اللي يقدمه تطبيق يومي — من توليد الجدول الذكي، للتمارين المتخصصة، لحفظ القرآن، وأكتر 🎯 الأساسيات المميزات الأساسية الأدوات اللي بتخلي يومك منظم ومتوازن 🎯 توليد الجدول الذكي في ثواني واحدة إدخال وقت الاستيقاظ وأوقات المدرسة إضافة الواجبات مع مواعيد التسليم تحديد وقت ومدة التدريب الرياضي جدول متوازن يحترم أولوياتك ضمان 9 ساعات نوم كافية 📖 الحفظ القرآني 114 سورة كاملة تقسيم ذكي: مراجعة قريبة، بعيدة، وحفظ جديد 114 سورة من CDN موثوق 10 قراء مشهورين للاستماع تلاوة آية بآية خطة حفظ مخصصة ⚽ التمارين الرياضية 18 تمرين مخصص 6 تمارين رشاقة (Agility) 6 تمارين قوة عضلية (Strength) 6 تمارين تحمل (Endurance) خطوات تفصيلية لكل تمرين عرض توضيحي متحرك 🍅 Pomodoro Timer تركيز 25/5 25 دقيقة تركيز / 5 دقائق راحة دائرة تقدم متحركة 4 أصوات محيطة (مطر، غابة، أمواج، صامت) إشعارات ذكية تتبع عدد الجلسات 🏆 نظام التحفيز 27 شارة +10 نقاط لكل مهمة مكتملة 27 شارة في 5 فئات Streak للأيام المتتالية مكافآت أسرية قابلة للتخصيص مشاركة الإنجاز 🌤️ الطقس الذكي مخصص لموقعك قراءة تلقائية لحالة الجو اقتراح تمارين منزلية لو مطر تحذيرات من الحرارة العالية نصائح للتسخين في الجو البارد يعتمد على Open-Meteo API 😊 الطاقة والمزاج تعديل تلقائي 3 مستويات: عالي، متوسط، منخفض تعديل مدة المذاكرة ضبط صعوبة التمارين تعديل حجم حفظ القرآن حماية من الإرهاق 🏖️ وضع الإجازة Weekend Mode إلغاء المدرسة تلقائياً زيادة وقت الرياضة (× 1.2) وقت أطول للترفيه حفظ قرآن مضاعف يوم مريح ومتوازن 🤖 التعديل الطارئ AI Adjust إعادة ترتيب المه",
+   "text": "اكتشف كل اللي يقدمه تطبيق يومي — من توليد الجدول الذكي، للتمارين المتخصصة، لحفظ القرآن، وأكتر الأدوات اللي بتخلي يومك منظم ومتوازن في ثواني واحدة 114 سورة كاملة 18 تمرين مخصص تركيز 25/5 27 شارة مخصص لموقعك تعديل تلقائي Weekend Mode AI Adjust Offline Ready Dark Mode 18 تمرين مخصص لمدافعي كرة القدم 3 فئات × 6 تمارين = 18 تمرين 5 فئات مختلفة لتحفيزك على الاستمرار كل شارة تحكي قصة إنجاز حقيقي مقارنة مع التطبيقات التانية انضم لمئات الطلاب اللي بينظموا وقتهم مع يومي منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/table_creator.html",
    "title": "🎨 صانع الجداول - يومي",
    "description": "صانع الجداول - أنشئ جدولك بنفسك",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية صانع الجداول 🎨 صانع الجداول أنشئ جدولك المخصص — يدوياً أو من قوالب جاهزة 🔨 إنشاء يدوي 📋 قوالب جاهزة 👁️ معاينة 💾 تصدير ⚙️ إعدادات الجدول 📅 اسم الجدول 🕐 وقت البداية 🕐 وقت النهاية 📅 الأيام كل الأيام أيام الأسبوع نهاية الأسبوع مخصص 🎨 لون الجدول ➕ إضافة مهمة 📝 اسم المهمة 🕐 من الساعة 🕐 إلى الساعة 🏷️ الفئة 📚 دراسة 📖 قرآن ⚽ رياضة 🏫 مدرسة 🍽️ وجبة 😴 نوم 📌 أخرى 📄 ملاحظات (اختياري) ➕ إضافة المهمة 📋 المهام المضافة 0 مهمة 0 دقيقة 0 ساعة 📝 ما فيش مهام لسه. ابدأ بإضافة مهام! 🗑️ حذف الكل 💾 حفظ الجدول 📋 اختر قالب جاهز 📚 يوم دراسي عادي جدول مثالي لأيام الأسبوع — مذاكرة + رياضة + قرآن 🏖️ يوم إجازة بدون مدرسة — رياضة أطول وترفيه وحفظ قرآن ⚽ يوم رياضي مكثف تركيز على التدريب واللياقة مع الحد الأدنى من الدراسة 📖 يوم امتحان تركيز كامل على المذاكرة والمراجعة 🕌 يوم قرآني حفظ ومراجعة قرآنية مكثفة ✨ من الصفر ابدأ بجدول فاضي وأضف مهامك بنفسك 👁️ معاينة الجدول 👀 ما فيش مهام لسه. ارجع لـ \"إنشاء يدوي\" وأضف مهامك. 💾 تصدير الجدول اختر الصيغة اللي تناسبك — تقدر تستخدم الجدول في تطبيق يومي أو تشاركه مع أصدقائك. 📄 تصدير JSON 📝 تصدير نصي 🖨️ طباعة 📥 استيراد جدول تقدر تستورد جدول من ملف JSON محفوظ مسبقاً. 🔗 حفظ في تطبيق يومي الجدول ده هيتحفظ في التطبيق مباشرة وهيبقى جاهز للاستخدام. ⚡ حفظ في التطبيق الآن ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽",
+   "text": "أنشئ جدولك المخصص — يدوياً أو من قوالب جاهزة ما فيش مهام لسه. ابدأ بإضافة مهام! ما فيش مهام لسه. ارجع لـ \"إنشاء يدوي\" وأضف مهامك. اختر الصيغة اللي تناسبك — تقدر تستخدم الجدول في تطبيق يومي أو تشاركه مع أصدقائك. تقدر تستورد جدول من ملف JSON محفوظ مسبقاً. الجدول ده هيتحفظ في التطبيق مباشرة وهيبقى جاهز للاستخدام. منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/test.html",
    "title": "🧪 صفحة الاختبار - يومي",
    "description": "صفحة اختبار التطبيق - تحقق من أن كل حاجة شغالة",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية اختبار 🧪 صفحة الاختبار تحقق من أن كل حاجة شغالة صح — ملفات، APIs، متصفح ⏸️ جاهز للاختبار اضغط \"تشغيل كل الاختبارات\" للبدء 0 ✅ نجح 0 ❌ فشل 0 ⚠️ تحذير 0 📊 الإجمالي ▶️ تشغيل كل الاختبارات 🔄 إعادة تعيين 📥 تحميل التقرير 🌐 البيئة والمتصفح 0/0 📁 الملفات والموارد 0/0 🔌 APIs الخارجية 0/0 ⚙️ المميزات 0/0 📋 سجل الاختبار 🗑️ مسح [جاهز] اضغط \"تشغيل كل الاختبارات\" للبدء --:--:-- 📊 ملخص النتائج الفئة نجح فشل تحذير الحالة 🌐 البيئة — — — لم يُختبر 📁 الملفات — — — لم يُختبر 🔌 APIs — — — لم يُختبر ⚙️ المميزات — — — لم يُختبر ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
+   "text": "تحقق من أن كل حاجة شغالة صح — ملفات، APIs، متصفح منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/yawmi/html/api.html",
    "title": "🔌 API - يومي",
    "description": "توثيق API تطبيق يومي - كل الـ endpoints والطرق",
-   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية API 🔌 توثيق API كل الـ endpoints المتاحة في تطبيق يومي — Flask REST API 💡 عن الـ API تطبيق يومي بيوفّر Flask REST API كامل يقدر يشتغل بشكل مستقل أو بالتوازي مع الواجهة. كل الردود بصيغة JSON، وموحّدة، ومش محتاجة توثيق. 🌐 Base URL http://localhost:5000/api 📋 نسخ ❤️ Health 👤 User 📅 Schedule ⚽ Workouts 📖 Quran 🌤️ Weather 🏆 Badges 🎁 Rewards 📊 Stats 💾 Backup ❤️ Health Check 1 endpoint فحص حالة السيرفر — يُستخدم عادةً من قِبل أدوات المراقبة. GET /health يرجع حالة السيرفر والإصدار. Response 📋 نسخ { \"success\" : true , \"data\" : { \"status\" : \"healthy\" , \"version\" : \"4.0.0\" , \"surahs_loaded\" : 114 } } 200 OK 👤 User API 6 endpoints إدارة بيانات المستخدم والإعدادات والإحصائيات. GET /api/user جلب بيانات المستخدم. POST /api/user تحديث بيانات المستخدم (name, age, gender, height, weight). Request Body 📋 نسخ { \"name\" : \"حازم\" , \"age\" : 13 , \"gender\" : \"male\" } GET /api/user/settings جلب الإعدادات (darkMode, sound, weekend...). PUT /api/user/settings تحديث الإعدادات. GET /api/user/stats جلب الإحصائيات (نقاط، Streak، مهام...). POST /api/user/stats تحديث الإحصائيات (زيادة نقاط/مهام/تمرين). 📅 Schedule API 4 endpoints إدارة الجدول اليومي — الحفظ، والتوليد، والتعديل. GET /api/schedule جلب الجدول الحالي. POST /api/schedule حفظ جدول جديد (استبدال الحالي). POST /api/schedule/generate توليد جدول تلقائياً بناءً على المدخلات. Request Body 📋 نسخ { \"wakeUp\" : \"06:00\" , \"schoolStart\" : \"07:00\" , \"schoolEnd\" : \"14:30\" , \"trainin",
+   "text": "كل الـ endpoints المتاحة في تطبيق يومي — Flask REST API فحص حالة السيرفر — يُستخدم عادةً من قِبل أدوات المراقبة. إدارة بيانات المستخدم والإعدادات والإحصائيات. إدارة الجدول اليومي — الحفظ، والتوليد، والتعديل. 18 تمرين رياضي في 3 فئات: رشاقة، قوة، وتحمل. القرآن الكريم — 114 سورة، 10 قراء، مع خطط الحفظ. حالة الطقس + نصائح رياضية حسب الجو. 27 شارة في 5 فئات — مع فحص الجديد. المكافآت الأسرية — إضافة، حذف، واستبدال. إحصائيات أسبوعية وشهرية + تصدير. النسخ الاحتياطي والاسترجاع. اختبر الـ endpoints مباشرة من المتصفح (يحتاج Flask server شغال). منظّم الطالب الرياضي الذكي © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/The-WebLang/docs.html",
    "title": "WebLang Docs · BTW · STW · MTWC",
    "description": "",
-   "text": "Web Lang Home Docs IDE Creator Quick Start BTW STW MTWC New in v1.1 All 10 languages How they connect Examples Cheat Sheet Common Mistakes WebLang Documentation v1.1 · A simple, readable web language that replaces HTML, CSS and JavaScript with 3 clean file types. 🚀 Quick Start A full interactive page in 3 tiny files: # page.btw link web.stw link web.mtwc title : My App t.1 \"Welcome\" [id:1] btn \"Dark Mode\" [id:2] img: photo.jpg # web.stw body([t.a:center],[f.f:Times],[c:white],[bg:black]) # web.mtwc btn.id = 2 , connect to 'page.btw': action(Dark) inclick btn: if (Dark) == true: (Dark) == false theme light else (Dark) == true theme dark 📄 BTW · Base Text Web Extension: .btw · Replaces: HTML · Purpose: structure and content of a web page. Page Tags Tag What it's for Example title Page title (tab name) title : My Page link Connect STW / MTWC files link web.stw meta Page info meta author : Ali icon Browser tab icon icon: logo.png Text Tags Tag What it's for Example t.1 – t.6 Headings (big → small) t.1 \"Welcome\" p Paragraph p \"Some words\" b Bold b \"important\" i Italic i \"note\" u Underline u \"text\" s Strikethrough s \"old\" code Code snippet code \"print('hi')\" quote Blockquote quote \"words\" mark Highlight mark \"highlight\" small Small text small \"fine print\" Link Tags Tag What it's for Example a Hyperlink. The address (HTML href ) can be written three ways a \"Google\" -> https://google.com a \"Google\" href=\"https://google.com\" a \"Google\" [href:https://google.com] anchor Jump to section ",
+   "text": "v1.1 · A simple, readable web language that replaces HTML, CSS and JavaScript with 3 clean file types. A full interactive page in 3 tiny files: Extension: .btw · Replaces: HTML · Purpose: structure and content of a web page. Extension: .stw · Replaces: CSS · Purpose: styles BTW elements using short property tags. Connect it with link web.stw in your .btw file. Every CSS property has exactly one official STW shortcode. No levels, no clashes. Older shortcodes such as f.s , b.col or b.ra still work in the IDE, but it warns you and shows the official one to use. Extension: .mtwc · Replaces: JavaScript · Purpose: logic and interactivity for BTW pages. These features now work in the IDE and in converted files. Convert each page and save it as its own file, for example page2.html . Links to .btw pages become .html links. Press Open files or drag files for any of the 10 languages (plus .md, .txt, .glb, images and media) onto the IDE. Each file gets its own tab and the page runs. Press Convert to get the HTML, CSS and JS files to download. If a file cannot be opened, the message under the editor says why and lists the endings that work. Every file you have is a tab above the editor: WebLang files, .md and .txt files, and media. Click a tab to edit or preview it, click × to close it. Text files are saved in this browser. Images, videos and models must be opened again after a reload. Press + next to the tabs, type a name with its ending, for example page.btw , and press Enter. You get a",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/The-WebLang/IDE.html",
    "title": "WebLang IDE · all 10 languages",
    "description": "",
-   "text": "Web Lang IDE Home Docs Creator Open files Convert ▶ Run link web.stw link web.mtwc title : My App t.1 \"Welcome to WebLang\" [id:1] p \"This page was rendered from BTW, STW and MTWC.\" btn \"Dark Mode\" [id:2] line row { card { t.2 \"Fast\" } card { t.2 \"Simple\" } card { t.2 \"Fun\" } } body([t.a:center],[f.f:Arial],[c:#1a1d2e],[bg:#f4f6ff]) btn([bg:#7c5cff],[c:white],[p:12px],[b.r:8px]) card([bg:white],[b.r:12px],[p:16px],[sh:0 4px 14px rgba(0,0,0,0.08)]) btn.id = 2 , connect to 'page.btw': action(Dark) inclick btn: if (Dark) == true: (Dark) == false theme light else (Dark) == true theme dark PREVIEW Converted files Back to editor Experimental subset. Check compiler warnings below. Download all three files into the same folder, then open the exported index.html. These outputs are separate from this IDE site. Links to .btw pages become .html links: convert each page and save it under that name (for example page2.html). index.html style.css script.js Download index.html Download all 3 files",
+   "text": "Experimental subset. Check compiler warnings below. Download all three files into the same folder, then open the exported index.html. These outputs are separate from this IDE site. Links to .btw pages become .html links: convert each page and save it under that name (for example page2.html).",
    "found": "link"
   },
   {
    "url": "https://hazemyt55.github.io/The-WebLang/Creator.html",
    "title": "The Creator · WebLang",
    "description": "",
-   "text": "Web Lang Home Docs IDE Creator H Hazem Full-Stack Developer · Programmer · Tech Creator The creator of WebLang. I build websites, applications and tools that solve real problems, and I enjoy turning ideas into working projects. WebLang started from one question: what if making a web page was as easy as writing three small files? GitHub · HazemYT55 Portfolio Why WebLang? The web runs on three languages, and every beginner has to learn all three at once. WebLang is an experimental prototype that reimagines them with one simple idea per file: BTW for structure, STW for style, and MTWC for logic. Short tags, clean syntax, learn it in minutes. Tech Stack Python HTML CSS JavaScript React Supabase More Projects Check out my other work on GitHub , including Emaar Tools , a suite of 15 productivity web apps, and MiniTerm , a customizable terminal simulator in Python. WebLang v1.0 · Experimental prototype · Made by Hazem · GitHub",
+   "text": "The creator of WebLang. I build websites, applications and tools that solve real problems, and I enjoy turning ideas into working projects. WebLang started from one question: what if making a web page was as easy as writing three small files?",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Structuring content with HTML - Learn web development | MDN",
+   "description": "HTML is the technology that defines the content and structure of any website. Written properly, it should also define the semantics (meaning) of the content in a machine-readable way, which is vital for accessibility, search engine optimization, and making use of the built-in features browsers provi",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better HTML is the technology that defines the content and structure of any website. Written properly, it should also define the semantics (meaning) of the content in a machine-readable way, which is vital for accessibility, search engine optimization, and making use of the built-in features browsers provide for content to work optimally. This module covers the basics of the language, before looking at key areas such as document structure, links, lists, images, forms, and more. Before starting this module, you don't need any previous HTML knowledge, but you should have at least basic familiarity with using computers and using the web passively (i.e., just looking at it and consuming content). You should have a basic work environment set up (as detailed in Installing basic software ), and understand how to create and manage files (as detailed in Dealing with files ). Both are parts of our Getting started with the web complete beginner's module. Note: If you are working on a computer, tablet, or another device where you can't create files, you can try running the code in an online editor such as CodePen or JSFiddle . Covers the absolute basics of HTML , to get you started — we define elements, attributes, and other important terms, and show where they fit in the language. We also show how a typica",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "CSS styling basics - Learn web development | MDN",
+   "description": "CSS (Cascading Style Sheets) is used to style and layout web pages — for example, to alter the font, color, size, and spacing of your content, split it into multiple columns, or add animations and other decorative features. This module provides all the CSS fundamentals you'll need for now, including",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better CSS (Cascading Style Sheets) is used to style and layout web pages — for example, to alter the font, color, size, and spacing of your content, split it into multiple columns, or add animations and other decorative features. This module provides all the CSS fundamentals you'll need for now, including syntax, features, and techniques. Before starting this module, you should have a basic work environment set up (as detailed in Installing basic software ), and understand how to create and manage files (as detailed in Dealing with files ). You should also be familiar with HTML (work through our Structuring content with HTML module if not). Note: If you are working on a computer, tablet, or another device where you can't create files, you can try running the code in an online editor such as CodePen or JSFiddle . CSS allows you to create great-looking web pages, but how does it work under the hood? This article explains what CSS is, what the basic syntax looks like, and how your browser applies CSS to HTML to style it. In this article, we will take a simple HTML document and apply CSS to it, learning some practical details of the language along the way. We will also review the CSS syntax features you've not looked at yet. In this challenge you will style a simple biography page, testing you on s",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "CSS layout - Learn web development | MDN",
+   "description": "In previous modules we looked at how to style and manipulate the boxes that your content sits inside. Now it's time to look at how to correctly lay out your boxes in relation to one another, and the browser viewport. This module looks at floats, positioning, other modern layout tools, and building r",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better In previous modules we looked at how to style and manipulate the boxes that your content sits inside. Now it's time to look at how to correctly lay out your boxes in relation to one another, and the browser viewport. This module looks at floats, positioning, other modern layout tools, and building responsive designs that will adapt to different devices, screen sizes, and resolutions. Before starting this module, you should be familiar with HTML , the basic fundamentals of CSS , and CSS text styling . Note: If you are working on a computer, tablet, or another device where you can't create files, you can try running the code in an online editor such as CodePen or JSFiddle . This lesson recaps some of the CSS layout features we've already touched upon in previous modules, such as different display values, as well as introducing some of the concepts we'll be covering throughout this module. It also covers the concept of normal flow in depth. Originally for floating images inside blocks of text, the float property became one of the most commonly used tools for creating multiple column layouts on webpages. With the advent of flexbox and grid it has now returned to its original purpose, as this article explains. Positioning allows you to take elements out of normal document flow and make them be",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Dynamic scripting with JavaScript - Learn web development | MDN",
+   "description": "JavaScript is a huge topic, with so many different features, styles, and techniques to learn, and so many APIs and tools built on top of it. This module focuses on the essentials of the core language, plus some key surrounding topics — learning these topics will give you a solid basis to work from.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better JavaScript is a huge topic, with so many different features, styles, and techniques to learn, and so many APIs and tools built on top of it. This module focuses on the essentials of the core language, plus some key surrounding topics — learning these topics will give you a solid basis to work from. Before starting this module, you don't need any previous JavaScript knowledge, but you should have worked through the previous modules in the course. You should at least know HTML and the basic fundamentals of CSS . Note: If you are working on a computer, tablet, or another device where you can't create files, you can try running the code in an online editor such as CodePen or JSFiddle . Welcome to the MDN beginner's JavaScript course! In this first article we will look at JavaScript from a high level, answering questions such as \"what is it?\", and \"what is it doing?\", and making sure you are comfortable with JavaScript's purpose. Now you've learned something about the theory of JavaScript, and what you can do with it, we are going to give you a crash course on the basic features of JavaScript via a completely practical tutorial. Here you'll build up a simple \"Guess the number\" game, step by step. When you built up the \"Guess the number\" game in the previous article, you may have found that it ",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "What's in the head? Web page metadata - Learn web development | MDN",
+   "description": "The head of an HTML document is the part that is not displayed in the web browser when the page is loaded. It contains metadata information such as the page <title>, links to CSS (if you choose to style your HTML content with CSS), links to custom favicons, and other metadata (data about the HTML, s",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better The head of an HTML document is the part that is not displayed in the web browser when the page is loaded. It contains metadata information such as the page <title> , links to CSS (if you choose to style your HTML content with CSS), links to custom favicons, and other metadata (data about the HTML, such as the author, and important keywords that describe the document). Web browsers use information contained in the head to render the HTML document correctly. In this article we'll cover all of the above and more, in order to give you a good basis for working with markup. Let's revisit the simple HTML document we covered in the previous article : The HTML head is the contents of the <head> element. Unlike the contents of the <body> element (which are displayed on the page when loaded in a browser), the head's content is not displayed on the page. Instead, the head's job is to contain metadata about the document. In the above example, the head is quite small: In larger pages however, the head can get quite large. Try going to some of your favorite websites and use the developer tools to check out their head contents. Our aim here is not to show you how to use everything that can possibly be put in the head, but rather to teach you how to use the major elements that you'll want to include in t",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Headings and paragraphs - Learn web development | MDN",
+   "description": "One of HTML's main jobs is to give text structure so that a browser can display an HTML document the way its developer intends. This article explains how HTML can be used to provide fundamental page structure by defining headings and paragraphs.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better One of HTML's main jobs is to give text structure so that a browser can display an HTML document the way its developer intends. This article explains how HTML can be used to provide fundamental page structure by defining headings and paragraphs. Most structured text consists of headings and paragraphs, whether you are reading a story, a newspaper, a college textbook, a magazine, etc. Structured content makes the reading experience easier and more enjoyable. In HTML, each paragraph has to be wrapped in a <p> element, like so: Each heading has to be wrapped in a heading element: There are six heading elements: h1 , h2 , h3 , h4 , h5 , and h6 . Each element represents a different level of content in the document; <h1> represents the main heading, <h2> represents subheadings, <h3> represents sub-subheadings, and so on. For example, in this story, the <h1> element represents the title of the story, the <h2> elements represent the title of each chapter, and the <h3> elements represent subsections of each chapter: It's really up to you what the elements involved represent, as long as the hierarchy makes sense. You just need to bear in mind a few best practices as you create such structures: To answer this question, let's take a look at text-start.html —a nice hummus recipe. This document's body ",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Emphasis_and_importance",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Emphasis and importance - Learn web development | MDN",
+   "description": "The previous article looked at why semantics are important in HTML, and focused on headings and paragraphs. This article continues on the theme of semantics, looking at HTML elements that apply emphasis and importance to text (parallel to italics and bold text in print media).",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better The previous article looked at why semantics are important in HTML, and focused on headings and paragraphs. This article continues on the theme of semantics, looking at HTML elements that apply emphasis and importance to text (parallel to italics and bold text in print media). In human language, we often emphasize certain words to alter the meaning of a sentence, and we often want to mark certain words as important or different in some way. HTML provides various semantic elements to allow us to mark up textual content with such effects, and in this section, we'll look at a few of the most common ones. When we want to add emphasis in spoken language, we stress certain words, subtly altering the meaning of what we are saying. Similarly, in written language we tend to stress words by putting them in italics. For example, the following two sentences have different meanings. I am glad you weren't late. I am glad you weren't late . The first sentence sounds genuinely relieved that the person wasn't late. In contrast, the second one, with both the words \"glad\" and \"late\" in italics, sounds sarcastic or passive-aggressive, expressing annoyance that the person arrived a bit late. In HTML we use the <em> (emphasis) element to mark up such instances. As well as making the document more interesting t",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Lists",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Lists - Learn web development | MDN",
+   "description": "Now let's turn our attention to lists. Lists are everywhere in life—from your shopping list to the list of directions you subconsciously follow to get to your house every day, to the lists of instructions you are following in these tutorials! It may not surprise you that HTML has a convenient set of",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better Now let's turn our attention to lists. Lists are everywhere in life—from your shopping list to the list of directions you subconsciously follow to get to your house every day, to the lists of instructions you are following in these tutorials! It may not surprise you that HTML has a convenient set of elements that allows us to define different types of list. On the web, we have three types of lists: unordered, ordered, and description lists. This lesson shows you how to use the different types. Unordered lists are used to mark up lists of items for which the order of the items doesn't matter. Let's take a grocery shopping list as an example: In this example, the items can be in any order. To create this list in HTML, we first wrap the whole list in a <ul> (unordered list) element. Then, we wrap each item in a <li> (list item) element: To give you some practice, we want you to have a go at marking up the previous list yourself: If you make a mistake, you can clear your work using the Reset button in the MDN Playground. If you get stuck, refer back to the previous code snippet. Ordered lists are lists in which the order of the items does matter. Let's take a set of directions as an example: The markup structure is the same as for unordered lists, except that you have to wrap the list items i",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Test_your_skills/HTML_text_basics",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Test your skills: HTML text basics - Learn web development | MDN",
+   "description": "The aim of this skill test is to help you assess whether you understand how to mark up text in HTML to give it structure and meaning.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better The aim of this skill test is to help you assess whether you understand how to mark up text in HTML to give it structure and meaning. Note: To get help, read our Test your skills usage guide. You can also reach out to us using one of our communication channels . In this task, we want you to mark up the provided HTML using semantic heading and paragraph elements. The starting point of the task looks like this: Here's the underlying code for this starting point: The updated content should look like this: Your finished HTML should look like this: In this task, we want you to turn the first un-marked up list into an unordered list, and the second one into an ordered list. The starting point of the task looks like this: Here's the underlying code for this starting point: The updated content should look like this: Your finished HTML should look like this: In this task, we want you to turn the provided animals and their definitions into a description list. The starting point of the task looks like this: Here's the underlying code for this starting point: The updated content should look like this: Your finished HTML should look like this: In this task, you are provided with a paragraph, and your aim is to use some inline elements to mark up a couple of appropriate words with strong importance, an",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Advanced text features - Learn web development | MDN",
+   "description": "There are many other elements in HTML for defining text semantics, which we didn't get to in the Emphasis and importance article. The elements described in this article are less known, but still useful to know about (and this is still not a complete list by any means). Here you'll learn about markin",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better There are many other elements in HTML for defining text semantics, which we didn't get to in the Emphasis and importance article. The elements described in this article are less known, but still useful to know about (and this is still not a complete list by any means). Here you'll learn about marking up quotations, computer code and other related text, subscript and superscript, contact information, and more. HTML contains features available for marking up quotations; which element you use depends on whether you are marking up a block or inline quotation. If a section of block level content (be it a paragraph, multiple paragraphs, a list, etc.) is quoted from somewhere else, you should wrap it inside a <blockquote> element to signify this, and include a URL pointing to the source of the quote inside a cite attribute. For example, the following markup is taken from the MDN <blockquote> element page: To turn this into a block quote, we would just do this: Browser default styling will render this as an indented paragraph, as an indicator that it is a quote; the paragraph above the quotation is there to demonstrate that. Inline quotations work in exactly the same way, except that they use the <q> element. For example, the below bit of markup contains a quotation from the MDN <q> page: Browser",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Test_your_skills/Advanced_HTML_text",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Test your skills: Advanced HTML text - Learn web development | MDN",
+   "description": "The aim of this skill test is to help you assess whether you understand how to use lesser-known HTML elements to mark up advanced semantic features.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better The aim of this skill test is to help you assess whether you understand how to use lesser-known HTML elements to mark up advanced semantic features . Note: To get help, read our Test your skills usage guide. You can also reach out to us using one of our communication channels . In this task, we want you to add some semantics to the provided HTML. To complete this task: The starting point of the task looks like this: Here's the underlying code for this starting point: The updated content should look like this: Your finished HTML should look like this: This page was last modified on Feb 3, 2026 by MDN contributors . Your blueprint for a better internet. Portions of this content are ©1998–2026 by individual mozilla.org contributors. Content available under a Creative Commons license .",
+   "found": "link"
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Marking_up_a_letter",
+   "external": true,
+   "license": "CC BY-SA 2.5 or later",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "title": "Challenge: Marking up a letter - Learn web development | MDN",
+   "description": "We all learn to write a letter sooner or later; it is also a useful example to test our text formatting skills. In this challenge, we give you a letter to mark up as a test for your HTML text formatting skills and knowledge of the HTML <head> contents.",
+   "text": "HTML: Markup language CSS: Styling language JavaScript: Scripting language Web APIs: Programming interfaces All web technology Learn web development Discover our tools Get to know MDN better We all learn to write a letter sooner or later; it is also a useful example to test our text formatting skills. In this challenge, we give you a letter to mark up as a test for your HTML text formatting skills and knowledge of the HTML <head> contents. To begin, click the Play button in the code sample panel below to open the provided body text in the MDN Playground. You'll follow the instructions in the sections that follow to mark up the text appropriately. For this project, your task is to mark up a letter that needs to be hosted on a university intranet. The letter is a response from a research fellow to a prospective PhD student concerning their application to the university. The character set of the document should be set as utf-8 using the appropriate <meta> tag. The author of the letter should be specified in an appropriate <meta> tag. You should set the language of the document as en-US . Include the following text inside a document title element: \"Awesome science application correspondence\". The following CSS should be included inside an appropriate element inside the head: The following live example shows what the letter should look like after being marked up. If you are getting stuck on how to achieve some of this, see the solution below the live example. Your finished HTML sh",
    "found": "link"
   }
  ]

@@ -20,5 +20,36 @@
   "My-Additions"
  ],
  "max_pages": 150,
- "delay_seconds": 1.0
+ "delay_seconds": 1.0,
+ "external": [
+  {
+   "urls": [
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript"
+   ],
+   "path_prefix": "/en-US/docs/Learn_web_development/Core/",
+   "max_pages": 15,
+   "follow": true,
+   "license": "CC BY-SA 2.5 or later",
+   "attribution": "Mozilla Contributors, MDN Web Docs",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "source_note": "MDN Web Docs"
+  },
+  {
+   "urls": [
+    "https://ar.wikipedia.org/wiki/جافا_سكريبت",
+    "https://ar.wikipedia.org/wiki/إتش_تي_إم_إل",
+    "https://ar.wikipedia.org/wiki/سي_إس_إس",
+    "https://ar.wikipedia.org/wiki/جامعة_الملك_سعود"
+   ],
+   "path_prefix": "/wiki/",
+   "max_pages": 4,
+   "follow": false,
+   "license": "CC BY-SA 4.0",
+   "attribution": "Wikipedia contributors",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_note": "Wikipedia"
+  }
+ ]
 }

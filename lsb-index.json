@@ -1,6 +1,6 @@
 {
  "bot": "LazemSearchBot/0.1 (+https://github.com/HazemYT55/Lazem-Search-Bot)",
- "generated": "2026-11-30T12:09:57Z",
+ "generated": "2026-11-30T12:22:20Z",
  "seeds": [
   "https://hazemyt55.github.io/Lazem-Browser/",
   "https://hazemyt55.github.io/The-Lazem-IDE/",
@@ -19,9 +19,10 @@
   "https://hazemyt55.github.io/The-WebLang/"
  ],
  "seed_count": 15,
- "page_count": 28,
- "seed_pages": 14,
+ "page_count": 29,
+ "seed_pages": 15,
  "discovered_by_links": 14,
+ "seeds_not_indexed": [],
  "pages": [
   {
    "url": "https://hazemyt55.github.io/Lazem-Browser/",
@@ -42,6 +43,13 @@
    "title": "IFW Editor · HZM",
    "description": "",
    "text": "IFW Editor 1x 2x 4x تحميل SVG تحميل PNG تحميل JPG حفظ ملف ifw كود IFW (image.ifw) المعاينة",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Dev-Guide/",
+   "title": "Home · Dev-Guide",
+   "description": "Dev-Guide: a beginner-friendly directory of developer services with verified free-tier limits and prices.",
+   "text": "Dev -Guide",
    "found": "seed"
   },
   {

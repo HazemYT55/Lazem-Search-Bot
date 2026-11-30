@@ -44,6 +44,7 @@ if (QP.has('tabs')) {
 if (QP.has('engine') && ENGINES.some(e => e.id === QP.get('engine'))) S.engine = QP.get('engine');
 if (QP.has('x') && QP.has('y')) { S.layout.x = +QP.get('x'); S.layout.y = +QP.get('y'); }
 if (QP.has('page')) cur().page = QP.get('page');
+if (QP.has('q')) { const t0 = cur(); t0.page = 'search'; t0.q = QP.get('q'); t0.src = 'lazem'; t0.article = null; }
 if (QP.has('err')) S.lastErr = QP.get('err');
 if (QP.has('modal')) addEventListener('load', () => { $('modal').hidden = false; });
 if (QP.has('cuts')) {
@@ -167,6 +168,7 @@ async function getJSON(url) {
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return (cache[url] = await r.json());
 }
+const cut = (s, n) => s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, '') + '…';
 const wikiHost = q => (isAr(q) ? 'ar' : 'en') + '.wikipedia.org';
 const tok = s => (s.toLowerCase().match(/[\p{L}\p{N}]+/gu) || []);
 async function lazemIndex(q) {
@@ -182,7 +184,7 @@ async function lazemIndex(q) {
       if (s) hit++; sc += s;
     }
     if (hit === words.length) out.push({ sc, title: p.title, url: p.url,
-      text: (p.description || p.text || '').slice(0, 220) });
+      text: cut(p.description || p.text || '', 220), ext: p.external ? { who: p.attribution, lic: p.license, url: p.license_url } : null });
   }
   return out.sort((x, y) => y.sc - x.sc).slice(0, 15);
 }
@@ -242,7 +244,16 @@ async function renderSearch() {
       const h = document.createElement('h4'); h.dir = 'auto'; h.textContent = r.title;
       const u = document.createElement('small'); u.dir = 'ltr'; u.textContent = r.url || '';
       const p = document.createElement('p'); p.dir = 'auto'; p.textContent = r.text;
-      body.append(h, u, p); a.appendChild(body);
+      body.append(h, u, p);
+      if (r.ext) {
+        const e = document.createElement('small'); e.dir = 'auto'; e.className = 'ext';
+        e.append('موقع خارجي · ' + r.ext.who + ' · ');
+        const l = document.createElement('a'); l.href = r.ext.url; l.target = '_blank'; l.rel = 'noopener'; l.textContent = r.ext.lic;
+        l.onclick = ev => ev.stopPropagation(); e.appendChild(l);
+        e.append(' · مقتطف مقصوص ومعدّل من النص الأصلي، والصفحة الأصلية عند الضغط');
+        body.appendChild(e);
+      }
+      a.appendChild(body);
       a.onclick = () => { if (r.article) { t.article = r.article; save(); renderSearch(); } else window.open(r.url, '_blank', 'noopener'); };
       box.appendChild(a);
     });

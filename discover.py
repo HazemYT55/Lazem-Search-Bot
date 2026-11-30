@@ -29,6 +29,8 @@ def discover(cfg, fetch=None, now=time.time, sleep=time.sleep, log=print):
     delay = float(cfg.get("delay_seconds", 1.5)); block = cfg.get("block", [])
     snippet = int(cfg.get("snippet_chars", 300)); allow_private = bool(cfg.get("allow_private", False))
     start = now(); deadline = start + max_s
+    crawler.MAX_BYTES = int(cfg.get("max_bytes", 3_000_000))   # run #2 dropped many pages for size/type; allow bigger homepages
+    retry_once = set()
     robots = Robots(crawler.UA)
     def remaining(): return deadline - now()
     def raw(u, robots=False):
@@ -55,47 +57,75 @@ def discover(cfg, fetch=None, now=time.time, sleep=time.sleep, log=print):
     def skip(u, why, src):
         cat = "excluded" if why.startswith("excluded") else "out_of_trial_scope" if why.startswith("out of trial") else "denied" if (why == "robots.txt" or "http 401" in why or "http 403" in why or "http 429" in why) else "not_fetched_or_not_indexed"
         skipped.append({"url": u, "category": cat, "reason": why, "found_from": src})
+    from concurrent.futures import ThreadPoolExecutor
+    W = int(cfg.get("workers", 8))
+    def precheck(url, src):
+        """Return host if the URL may be fetched, else log a skip and return None."""
+        p = urllib.parse.urlsplit(url); low = url.lower()
+        if p.scheme not in ("http", "https"): skip(url, "not http(s)", src); return None
+        if host_in(p.netloc, excl): skip(url, "excluded domain (policy list)", src); return None
+        if host_in(p.netloc, priv): skip(url, "excluded: private/mail/account endpoint (policy)", src); return None
+        if allow is not None and not host_in(p.netloc, allow): skip(url, "out of trial scope (host not in supplied allowlist)", src); return None
+        if blocked(url, block): skip(url, "blocked by config", src); return None
+        if low.split("?")[0].endswith(BAD_EXT): skip(url, "not an HTML page (file type)", src); return None
+        if any(w in low for w in SKIP_WORDS): skip(url, "login/account/cart style page", src); return None
+        if len(p.query) > 60: skip(url, "long query string (likely generated page)", src); return None
+        host = p.netloc.lower()
+        if per_host.get(host, 0) >= host_cap: skip(url, "host cap reached (%d)" % host_cap, src); return None
+        return host
+    def work(url):
+        if not robots.allowed(url, lambda u, robots=False: fetch(u, True) if robots else fetch(u, False)): return "robots", None
+        return fetch(url, False)
+    pool = ThreadPoolExecutor(max_workers=W)
     while queue:
         if remaining() <= 0: stop = "time limit reached"; break
         if len(added) >= maxp: stop = "page limit reached"; break
-        url, depth, src = queue.pop(0)
-        if url in seen: continue
-        seen.add(url)
-        p = urllib.parse.urlsplit(url)
-        if p.scheme not in ("http", "https"): skip(url, "not http(s)", src); continue
-        low = url.lower()
-        if host_in(p.netloc, excl): skip(url, "excluded domain (policy list)", src); continue
-        if host_in(p.netloc, priv): skip(url, "excluded: private/mail/account endpoint (policy)", src); continue
-        if allow is not None and not host_in(p.netloc, allow): skip(url, "out of trial scope (host not in supplied allowlist)", src); continue
-        if blocked(url, block): skip(url, "blocked by config", src); continue
-        if low.split("?")[0].endswith(BAD_EXT): skip(url, "not an HTML page (file type)", src); continue
-        if any(w in low for w in SKIP_WORDS): skip(url, "login/account/cart style page", src); continue
-        if len(p.query) > 60: skip(url, "long query string (likely generated page)", src); continue
-        host = p.netloc.lower()
-        if per_host.get(host, 0) >= host_cap: skip(url, "host cap reached (%d)" % host_cap, src); continue
-        if not robots.allowed(url, lambda u, robots=False: fetch(u, True) if robots else fetch(u, False)): skip(url, "robots.txt", src); continue
-        wait = max(delay, robots.delay(url)) - (now() - last.get(host, 0))
-        if wait > 0:
-            if wait >= remaining(): stop = "time limit reached"; break
-            sleep(wait)
-        code, body = fetch(url, False); last[host] = now()
-        if code != 200 or body is None: skip(url, "http %s / not html / too big / unreachable" % code, src); continue
-        pg = Page(); pg.feed(body.decode("utf-8", "replace"))
-        if not pg.nofollow and depth < max_depth:
-            for h in [l for l in pg.links if not l.startswith(("#",))][:links_cap]:
-                if h.startswith(("mailto:", "tel:", "javascript:", "#")): continue
-                queue.append((norm(urllib.parse.urljoin(url, h)), depth + 1, url))
-        if pg.noindex: skip(url, "meta noindex", src); continue
-        ptxt = re.sub(r"\s+", " ", " ".join(pg.ptext)).strip()
-        text = ptxt if len(ptxt) >= 120 else re.sub(r"\s+", " ", " ".join(pg.text)).strip()
-        if len(text) < 80: skip(url, "too little text", src); continue
-        sig = (pg.title.strip(), text[:300])
-        if sig in sigs: skip(url, "duplicate of another page", src); continue
-        sigs.add(sig); per_host[host] = per_host.get(host, 0) + 1
-        added.append({"url": url, "title": re.sub(r"\s+", " ", pg.title).strip() or url, "description": pg.desc[:200],
-                      "snippet": text[:snippet], "depth": depth, "found_from": src or "(seed)",
-                      "reason": "seed page" if depth == 0 else "linked from %s, passed robots/meta/cap checks" % src})
-        log("added", url)
+        batch = []; used = set(); keep = []; i = 0; next_ready = None
+        while i < len(queue) and len(batch) < W and i < 600:
+            item = queue[i]; i += 1
+            url, depth, src = item
+            if url in seen: continue
+            host = urllib.parse.urlsplit(url).netloc.lower()
+            if host in used: keep.append(item); continue
+            wait = max(delay, robots.delay(url)) - (now() - last.get(host, 0))
+            if wait > 0:
+                keep.append(item); next_ready = wait if next_ready is None else min(next_ready, wait); continue
+            seen.add(url)
+            if precheck(url, src) is None: continue
+            used.add(host); batch.append(item)
+        queue[:] = keep + queue[i:]
+        if not batch:
+            if not queue: break
+            w = next_ready if next_ready is not None else 0.2
+            if w >= remaining(): stop = "time limit reached"; break
+            sleep(max(w, 0.05)); continue
+        futs = [(it, pool.submit(work, it[0])) for it in batch]
+        for (url, depth, src), fu in futs:
+            host = urllib.parse.urlsplit(url).netloc.lower()
+            try: code, body = fu.result()
+            except Exception as e: code, body = 0, None
+            last[host] = now()
+            if code == "robots": skip(url, "robots.txt", src); continue
+            if code in (0, 500, 502, 503, 504) and url not in retry_once and remaining() > 30:
+                retry_once.add(url); seen.discard(url); queue.append((url, depth, src)); continue   # one polite retry for timeouts/5xx
+            if code != 200 or body is None: skip(url, "http %s / not html / too big / unreachable" % code, src); continue
+            pg = Page(); pg.feed(body.decode("utf-8", "replace"))
+            if not pg.nofollow and depth < max_depth:
+                for h in [l for l in pg.links if not l.startswith(("#",))][:links_cap]:
+                    if h.startswith(("mailto:", "tel:", "javascript:", "#")): continue
+                    queue.append((norm(urllib.parse.urljoin(url, h)), depth + 1, url))
+            if pg.noindex: skip(url, "meta noindex", src); continue
+            ptxt = re.sub(r"\s+", " ", " ".join(pg.ptext)).strip()
+            text = ptxt if len(ptxt) >= 120 else re.sub(r"\s+", " ", " ".join(pg.text)).strip()
+            if len(text) < 80: skip(url, "too little text", src); continue
+            sig = (pg.title.strip(), text[:300])
+            if sig in sigs: skip(url, "duplicate of another page", src); continue
+            sigs.add(sig); per_host[host] = per_host.get(host, 0) + 1
+            added.append({"url": url, "title": re.sub(r"\s+", " ", pg.title).strip() or url, "description": pg.desc[:200],
+                          "snippet": text[:snippet], "depth": depth, "found_from": src or "(seed)",
+                          "reason": "seed page" if depth == 0 else "linked from %s, passed robots/meta/cap checks" % src})
+            log("added", url)
+    pool.shutdown(wait=False, cancel_futures=True)
     left = [q for q in queue if q[0] not in seen]
     unvisited_seeds = [q[0] for q in left if q[1] == 0]
     for sl in seeds_log:

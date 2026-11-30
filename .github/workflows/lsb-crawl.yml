@@ -1,0 +1,35 @@
+# Manual only (no schedule). Runs the tests, crawls the seeds, commits lsb-index.json if it changed.
+
+name: Lazem Search Bot (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write        # only so the job can commit the index file; nothing else
+
+concurrency:
+  group: lsb-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests
+        run: python3 test_crawler.py
+      - name: Crawl
+        run: python3 crawler.py --config seeds.json --out lsb-index.json
+      - name: Commit index if changed
+        run: |
+          if [ -z "$(git status --porcelain -- lsb-index.json)" ]; then
+            echo "Index unchanged."
+          else
+            git config user.name "lazem-search-bot"
+            git config user.email "lazem-search-bot@users.noreply.github.com"
+            git add lsb-index.json
+            git commit -m "Update search index"
+            git push
+          fi

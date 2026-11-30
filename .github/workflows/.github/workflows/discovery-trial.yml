@@ -1,0 +1,21 @@
+# Manual only, no schedule. One bounded discovery trial (5 minutes), report saved as a run artifact.
+# Nothing is committed and nothing is published by this workflow.
+name: Lazem discovery trial (manual, 5 min)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests
+        run: python3 test_discover.py
+      - name: Run the trial (stops itself at 300 s)
+        run: python3 discover.py --config discovery.json --out discovery-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery-report
+          path: discovery-report.json

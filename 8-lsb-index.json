@@ -1,0 +1,230 @@
+{
+ "bot": "LazemSearchBot/0.1 (+https://github.com/HazemYT55/Lazem-Browser)",
+ "generated": "2026-11-30T11:50:16Z",
+ "seeds": [
+  "https://hazemyt55.github.io/Lazem-Browser/",
+  "https://hazemyt55.github.io/The-Lazem-IDE/",
+  "https://hazemyt55.github.io/IFW/",
+  "https://hazemyt55.github.io/Dev-Guide/",
+  "https://hazemyt55.github.io/yawmi/",
+  "https://hazemyt55.github.io/Frontend-h/",
+  "https://hazemyt55.github.io/Get-Services/",
+  "https://hazemyt55.github.io/Dream-be-real/",
+  "https://hazemyt55.github.io/Projects-Public/",
+  "https://hazemyt55.github.io/Build-it-for-free/",
+  "https://hazemyt55.github.io/RoadMap/",
+  "https://hazemyt55.github.io/Side-Quest-Arabi/",
+  "https://hazemyt55.github.io/Be-A-Dev-By-Hazem/",
+  "https://hazemyt55.github.io/Courses-by-Ai-for-free/",
+  "https://hazemyt55.github.io/The-WebLang/"
+ ],
+ "seed_count": 15,
+ "page_count": 29,
+ "seed_pages": 15,
+ "discovered_by_links": 14,
+ "pages": [
+  {
+   "url": "https://hazemyt55.github.io/Lazem-Browser/",
+   "title": "Lazem Browser",
+   "description": "",
+   "text": "+ ⠿ اسحبني بحث الإعدادات حجم العناصر لون الخلفية رجوع للوضع الأصلي الصفحة دي مش موجودة العنوان مش من صفحات لازم الداخلية. الصفحات المتاحة: lazem://newtab و lazem://settings إضافة اختصار إضافة إلغاء ⚙",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/The-Lazem-IDE/",
+   "title": "The Lazem IDE - code in your browser",
+   "description": "",
+   "text": "The Lazem IDE Write and run code in your browser - your files are stored locally ▶ Run Reset project HTML, CSS and JavaScript run for real right here in a sandbox. Files with other extensions are editable, but running them needs a compiler or interpreter this browser IDE does not have - the editor will say so instead of pretending. Your files are stored locally; code you run in the preview can still make network requests if the sandboxed browser allows them. Files + New - Rename Download Delete 1 Preview Console Press Run to see your page or app here. Your code is stored in this browser's localStorage on this device only. Auto-saves as you type. Previewed code runs in a sandbox but can make network requests if it wants to.",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/IFW/",
+   "title": "IFW Editor · HZM",
+   "description": "",
+   "text": "IFW Editor 1x 2x 4x تحميل SVG تحميل PNG تحميل JPG حفظ ملف ifw كود IFW (image.ifw) المعاينة",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Dev-Guide/",
+   "title": "Home · Dev-Guide",
+   "description": "Dev-Guide: a beginner-friendly directory of developer services with verified free-tier limits and prices.",
+   "text": "Dev -Guide",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/",
+   "title": "⚽ يومي - منظّم الطالب الرياضي الذكي",
+   "description": "يومي - تطبيق ذكي لتنظيم الوقت اليومي للطالب الرياضي. 114 سورة قرآنية، 18 تمرين، 27 شارة.",
+   "text": "⚽ يومي المميزات 📖 القرآن ⚽ التمارين طريقة الاستخدام عن التطبيق 🚀 ابدأ الآن ⚽ يومي v4.0 منظّم الطالب الرياضي الذكي تطبيق يولّد جدولك اليومي تلقائياً في ثواني — يجمع بين الدراسة، الرياضة، حفظ القرآن، والنوم الكافي. 🚀 ابدأ الآن مجاناً ⬇️ حمّل التطبيق 114 سورة قرآنية 18 تمرين رياضي 27 شارة إنجاز ⬇️ ✨ المميزات إيه اللي في التطبيق؟ كل اللي محتاجه الطالب الرياضي في تطبيق واحد 🎯 توليد جدول ذكي التطبيق يولّد جدولك اليومي تلقائياً في ثواني — يراعي أوقاتك وواجباتك ورياضتك. 📖 القرآن الكريم 114 سورة كاملة مع 10 قراء مشهورين. استمع لكل سورة أو آية على حدة. ⚽ 18 تمرين رياضي مكتبة كاملة من التمارين — رشاقة، قوة عضلية، وتحمل. مخصصة للمدافعين. 🍅 Pomodoro Timer مؤقت تركيز 25 دقيقة + راحة 5 دقائق مع أصوات هادئة (مطر، غابة، أمواج). 🏆 27 شارة إنجاز نظام تحفيز كامل — نقاط، شارات، Streak، ومكافآت أسرية قابلة للتخصيص. 📊 إحصائيات مفصلة تتبع تقدمك مع رسوم بيانية أسبوعية وتقارير شاملة عن أدائك. 🌤️ الطقس الذكي يقرأ حالة الجو ويقترح تمارين منزلية لو الجو مش مناسب للتمرين الخارجي. 😊 الطاقة والمزاج اختر طاقتك اليومية والتطبيق يعدّل صعوبة اليوم تلقائياً. 📴 يعمل بدون إنترنت كل البيانات محفوظة على جهازك — لا يُرفع أي شيء للسيرفر. 📖 القرآن الكريم 114 سورة كاملة استمع للقرآن بصوت 10 قراء مشهورين 📖 افتح القرآن كامل 114 سورة 6,236 آية 10 قراء 30 جزء ⚽ مكتبة التمارين 18 تمرين رياضي مخصصة لمدافعي كرة القدم — رشاقة، قوة، وتحمل 🏃 الرشاقة 6 تمارين سلّم الرشاقة تغيير الاتجاه 180° Zig-Zag 💪 القوة العضلية 6 تمارين قرفصاء بلانك ضغط 🫀 التحمل 6 تمارين جري خفيف قفز الحبل جري متقطع ⚽ افتح مكتبة التمارين 🏆 نظام التحفيز 27 شارة ",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Frontend-h/",
+   "title": "Frontend Docs - learn HTML, CSS and JavaScript",
+   "description": "Free, readable docs for learning frontend web development: HTML, CSS, JavaScript and practice.",
+   "text": "Skip to content Menu Frontend Docs Dark Frontend Docs is a free reading site. It has no accounts, no tracking and no ads. Lesson facts were checked against MDN Web Docs on 2026-11-28 (sources are listed under each lesson). The text has not been reviewed by a person yet.",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Get-Services/",
+   "title": "Get Services",
+   "description": "",
+   "text": "Skip to content Get Services",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Dream-be-real/",
+   "title": "Dream be real",
+   "description": "",
+   "text": "Skip to content Dream be real",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Projects-Public/",
+   "title": "Projects Public",
+   "description": "",
+   "text": "Skip to content Projects Public",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Build-it-for-free/",
+   "title": "Build it for free",
+   "description": "",
+   "text": "Skip to content Build it for free",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/RoadMap/",
+   "title": "RoadMap - build your programming learning plan",
+   "description": "Choose from 100 programming languages, answer a few questions, and get a personalized learning roadmap you can edit and track. Free and local-first.",
+   "text": "Skip to content Road Map Home Languages RoadMap is a free, open-source learning planner. Roadmaps are generated locally from a curated catalog - no account and no AI service. Progress is stored only in this browser's local storage; clearing browser data deletes it.",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Side-Quest-Arabi/",
+   "title": "Side Quest",
+   "description": "",
+   "text": "Side Quest Login Sign Up Login 12:00 Monday, Jan 1 💬 Side Chat 𝕏 Side Posts 📝 To-Do 👥 Contacts ⚙️ Settings ← SideChat 📷 🔍 ⋮ New Chat Settings Log out 👥 Side Quest Team Now Tap to open the group... 📞 No recent calls 💬 Chats 📞 Calls ← 👥 Side Quest Team 😊 📎 🎤 ← U User 😊 📎 🎤 ← 𝕏 For you Search Type a name to search for users. Nothing to see here — yet Welcome to your inbox! + 🏠 🔍 🔔 ✉️ ✕ Post 🖼️ 🎁 📍 📅 📁 Add Media ← My Tasks Add ← Contacts Add Friend ← Settings 👤 User Hey there! I am using Side Quest. Edit Phone Appearance 🖼️ Upload Wallpaper › 🎨 Theme › Account 🔒 Privacy › Log Out Edit Profile Cancel Save Choose Theme 🌙 Dark ☀️ Light Cancel",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Be-A-Dev-By-Hazem/",
+   "title": "Be a dev by Hazem",
+   "description": "",
+   "text": "Be a dev by Hazem One place to find every project we made, and what each one is for. Every project below has a plain explanation and an honest status, so you can tell what you can open today. Search projects Logo is a placeholder. Statuses checked .",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/Courses-by-Ai-for-free/",
+   "title": "Courses By AI For Free",
+   "description": "Browse 100 programming languages and follow beginner lesson outlines. Only a few lessons have videos so far.",
+   "text": "Skip to content Courses By AI For Free Home Catalog Saved & progress Educational outlines only. Only 6 lessons have short automated slideshow videos; no AI video generation is connected. Progress and bookmarks are stored in this browser only.",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/The-WebLang/",
+   "title": "WebLang · BTW · STW · MTWC",
+   "description": "",
+   "text": "Web Lang Home Docs IDE Creator BTW · STW · MTWC The web, rewritten in 3 simple files WebLang replaces HTML, CSS and JavaScript with three clean, readable file types you can learn in minutes. Try the IDE Read the Docs Three files. That's the whole language. Each one does the job of a classic web technology, with a fraction of the syntax. 📄 BTW replaces HTML Structure and content. Headings, buttons, forms, layouts and media in short, readable lines. .btw 🎨 STW replaces CSS Styling with short property tags. [bg:black] instead of background-color: black . .stw ⚡ MTWC replaces JavaScript Logic and interactivity. Events, variables and actions in plain words: inclick btn: .mtwc A full interactive page, in 3 tiny files This is real WebLang. Paste it into the IDE and press Run, or open the files with Open files. page.btw link web.stw link web.mtwc title : My App t.1 \"Welcome\" [id:1] btn \"Dark Mode\" [id:2] web.stw body([t.a:center], [f.f:Arial], [c:white], [bg:#11142a]) btn([bg:#7c5cff], [c:white],[p:12px], [b.r:8px]) web.mtwc btn.id = 2 , connect to 'page.btw' : action(Dark) inclick btn: if (Dark) == true: (Dark) == false theme light else (Dark) == true theme dark WebLang v1.1 · Experimental prototype · Made by Hazem · GitHub",
+   "found": "seed"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/quran.html",
+   "title": "📖 القرآن الكريم - يومي",
+   "description": "القرآن الكريم - 114 سورة كاملة مع التلاوة",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية القرآن 📖 القرآن الكريم 114 سورة كاملة — للقراءة والاستماع، مع 10 قراء مشهورين 📚 114 سورة 📖 6,236 آية 🎙️ 10 قراء 🕌 30 جزء 🔍 📚 الكل 0 🕋 مكية 0 🕌 مدنية 0 ⚡ قصيرة 0 جاري تحميل قائمة السور... 🎙️ القراء المتاحون اختر قارئك المفضل — هيُستخدم في تشغيل السور والآيات × — ▶️ استمع للسورة كاملة بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ جاري تحميل السورة... ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License 📖 مصدر النص القرآني: quran-json",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/workouts.html",
+   "title": "⚽ مكتبة التمارين - يومي",
+   "description": "مكتبة التمارين الرياضية - 18 تمرين مخصص لمدافعي كرة القدم",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 ابدأ الآن الرئيسية التمارين ⚽ مكتبة التمارين 18 تمرين مخصص لمدافعي كرة القدم — رشاقة، قوة، وتحمل ⚽ 18 تمرين 🏃 6 رشاقة 💪 6 قوة 🫀 6 تحمل 🏃 الرشاقة 6 💪 القوة العضلية 6 🫀 التحمل 6 جاري تحميل التمارين... × ⚽ — ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/how_to_use.html",
+   "title": "📚 طريقة الاستخدام - يومي",
+   "description": "طريقة استخدام تطبيق يومي - دليل شامل خطوة بخطوة",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية طريقة الاستخدام 📚 طريقة الاستخدام دليل شامل خطوة بخطوة — من التثبيت لحد الاحتراف 🧭 اذهب مباشرة إلى 📥 التثبيت 🚀 أول مرة 📅 توليد الجدول ✅ المهام 🍅 Pomodoro ⚽ التمارين 📖 القرآن 🏆 الشارات 💡 نصائح ❓ أسئلة 1 📥 تثبيت التطبيق اختر الطريقة المناسبة لجهازك عندك 4 طرق لتثبيت يومي على جهازك: 🤖 Android: حمّل ملف APK من صفحة التحميل، وافق على \"تثبيت من مصادر غير معروفة\"، واضغط تثبيت. 🍎 iPhone / iPad: افتح الرابط من Safari، اضغط زر المشاركة 📤، اختر \"إضافة إلى الشاشة الرئيسية\". 💻 Windows: حمّل ملف HTA، دوس عليه مرتين. أو استخدم Chrome لـ \"تثبيت التطبيق\". 🐧 Linux / macOS: افتح الرابط في المتصفح — التطبيق يعمل مباشرة بدون تثبيت. 💡 نصيحة: لو تستخدم Android، النسخة APK هي الأفضل — تعمل بدون إنترنت وتشتغل من أيقونة على الشاشة الرئيسية. 2 🚀 أول تشغيل للتطبيق املأ بياناتك الأساسية أول ما تفتح التطبيق، املأ البيانات دي: بياناتك الشخصية: الاسم (مثلاً: أحمد) العمر (الافتراضي 13) الجنس (ولد / بنت) الطول والوزن (اختياري — لحساب السعرات) أوقاتك اليومية: 🕐 وقت الاستيقاظ (مثلاً: 6:00 ص) 🏫 وقت الذهاب للمدرسة (7:00 ص) 🏠 وقت العودة من المدرسة (2:30 م) طاقتك اليومية: اختر أحد 3 مستويات: 💪 عالية — يوم مكثف 🙂 متوسطة — يوم عادي 😴 منخفضة — يوم خفيف ✨ مهم: البيانات تُحفظ تلقائياً. مش محتاج تعمل Save يدوي. 3 📅 توليد الجدول اليومي السحر كله هنا ✨ بعد ما تملأ البيانات، اضغط الزر الأخضر \"🎯 ولّد جدولي الآن\" . هيتم توليد جدول كامل لك يشمل: 🌅 الاستيقاظ والفجر — 15 دقيقة 📖 الحفظ القرآني — حسب عدد الصفحات 🍳 الفطور والاستعداد 🏫 المدرسة — حسب أ",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/about.html",
+   "title": "ℹ️ عن التطبيق - يومي",
+   "description": "عن تطبيق يومي - المطور، الرؤية، الخصوصية، والترخيص",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية عن التطبيق ℹ️ عن التطبيق تعرف على يومي — القصة، الرؤية، المطوّر، الخصوصية، والترخيص 📑 محتويات الصفحة القصة الرؤية المطور التقنيات التطوير الخصوصية الشروط الترخيص التواصل 📖 قصة يومي كل حاجة بدأت من مشكلة حقيقية. طالب في 13 سنة، مدافع في فريق كرة قدم، وحافظ للقرآن — بس اليوم مكنش كفاية. المدرسة، الواجبات، التدريب، الحفظ، والراحة... اليوم بيجري وبيخلص من غير ما تحقق أي حاجة حقيقية. كنت بصحى الصبح وأقعد أفكر: \"أبدأ بإيه؟ المذاكرة؟ التمرين؟ ولا الحفظ؟\" وبعدين أكتشف إن اليوم خلص وأنا ضيعت الوقت في التفكير نفسه! كان محتاج حد ينظملي اليوم تلقائياً — فقررت أعمل التطبيق بنفسي. — حازم، مطوّر التطبيق يومي مش مجرد تطبيق تنظيم وقت. هو حل عملي لمشكلة حقيقية بيعيشها كل طالب رياضي في سن المراهقة. تطبيق بيفهم طبيعة حياتك، بيولّد جدول متوازن، وبيساعدك تكمّل على المدى الطويل. 🎯 رؤيتنا نساعد كل طالب رياضي في العالم العربي ينظم يومه بذكاء، ويوازن بين الدراسة والرياضة والقرآن والحياة — عشان يبقى بطل في كل حاجة، مش في حاجة واحدة بس. 👨‍💻 عن المطوّر 👦 حازم (Hazem) 13 سنة · مدافع كرة قدم · طالب · مبرمج ناشئ 💪 🐙 GitHub 🎮 itch.io ⚽ المشروع أنا طالب في الثالثة عشر، بلعب كرة قدم في مركز الدفاع، وحابب البرمجة. بدأت أتعلم HTML و CSS و JavaScript من سن 11، وده أول مشروع كامل بحس بيه بالفخر. عملت التطبيق ده عشان أساعد نفسي أولاً، وبعدين كل زمايلي وأصحابي في المدرسة والنادي. حلمي إن كل طالب رياضي عربي يلاقي تطبيق يفهمه ويخدمه. 🛠️ التقنيات المستخدمة التطبيق مبني بالكامل بتقنيات الويب الحديثة — بدون أي مكتبات خارجية ثقيلة، وبدون تع",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/information.html",
+   "title": "👤 بياناتك الشخصية - يومي",
+   "description": "بياناتك الشخصية - يومي",
+   "text": "⚽ أهلاً بيك في يومي! خلينا نتعرف عليك الأول 👋 👤 بياناتك الشخصية البيانات دي بتساعدنا نخصصلك تجربتك. كل حاجة محفوظة على جهازك فقط 🔒 الاسم العمر الجنس 👦 ولد 👧 بنت الطول (سم) — اختياري الوزن (كجم) — اختياري 🚀 يلا نبدأ! تخطي وابدأ الآن ←",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/github.html",
+   "title": "🐙 GitHub - يومي",
+   "description": "مشروع يومي مفتوح المصدر على GitHub - ساهم في التطوير",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية GitHub 🐙 المشروع على GitHub مفتوح المصدر · مجاني · مرحّب بالمساهمات 📁 yawmi by HazemYT55 ⚽ منظّم الطالب الرياضي الذكي — تطبيق PWA لتوليد جدول يومي متوازن، مع 18 تمرين رياضي، 27 شارة، القرآن كامل، وكل اللي محتاجه الطالب الرياضي. ⭐ — Stars 🍴 — Forks 🐛 — Issues 📜 MIT License ⭐ Star على GitHub 🍴 Fork المشروع 🐛 الإبلاغ عن مشكلة 📄 — ملف 💻 — سطر كود 🎯 v4.0 الإصدار 🌍 AR اللغة 🚀 ابدأ بسرعة لتشغيل المشروع محلياً على جهازك، اتبع الخطوات البسيطة دي: Terminal 📋 نسخ # 1. استنسخ المشروع git clone https://github.com/HazemYT55/yawmi.git # 2. ادخل للمجلد cd yawmi # 3. شغّل سيرفر محلي python -m http.server 8000 # 4. افتح المتصفح على # http://localhost:8000 Alternative (Python API Server) 📋 نسخ # لتشغيل Flask API Server pip install flask flask-cors cd py python api.py # السيرفر على http://localhost:5000 🤝 كيف تساهم؟ المشروع مفتوح للمساهمات! سواء كنت مطور، مصمم، أو حتى عندك اقتراح — كل مساهمة مرحّب بها. 1. Fork المشروع اضغط زر \"Fork\" في أعلى صفحة GitHub لإنشاء نسخة خاصة بك 2. استنسخ نسختك git clone https://github.com/YOUR-USERNAME/yawmi.git 3. أنشئ فرع جديد git checkout -b feature/amazing-feature 4. اعمل التعديلات و Commit git commit -m 'أضفت ميزة رائعة' 5. ارفع الفرع git push origin feature/amazing-feature 6. افتح Pull Request ارجع لـ GitHub وافتح PR — هنراجعه في أقرب وقت Git Workflow 📋 نسخ # خطوات Git الكاملة git checkout -b feature/amazing-feature git add . git commit -m \"إضافة ميزة جديدة\" git push origin featur",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/app.html",
+   "title": "⚽ يومي - التطبيق",
+   "description": "يومي - تطبيق تنظيم الوقت للطالب الرياضي",
+   "text": "⚽ يومي v4.0 منظّم الطالب الرياضي الذكي 🏠 🔊 🌙 ⚙️ 🔥 0 يوم ⭐ 0 نقطة 🏖️ يوم إجازة 🌤️ جاري التحميل... 👦 أهلاً بطل! 13 سنة ✏️ 🏖️ وضع اليوم 🏖️ يوم إجازة (بدون مدرسة) عند تفعيله: يُلغى وقت المدرسة، ويزيد وقت الرياضة والترفيه والحفظ. 😊 طاقتك اليوم التطبيق سيعدّل صعوبة اليوم حسب طاقتك. 💪 عالية 🙂 متوسطة 😴 منخفضة 🌅 أوقاتك اليومية وقت الاستيقاظ وقت الذهاب للمدرسة وقت العودة من المدرسة 📚 الواجبات المدرسية ➕ إضافة واجب جديد 📖 الحفظ القرآني 📌 مراجعة قريبة 📖 مراجعة قديمة 🆕 حفظ جديد 📖 افتح القرآن الكريم ⚽ الرياضة والتدريب وقت التدريب الرياضي مدة التدريب (دقائق) نوع التمرين اليومي 🏃 رشاقة وتغيير اتجاه 🦘 قفز ورأسيات 💪 لياقة بدنية 🛡️ تمركز دفاعي 😌 راحة واستشفاء ⚽ افتح مكتبة التمارين 🎯 ولّد جدولي الآن 📊 تقدم اليوم 0% 0 من 0 مهمة مكتملة 🤖 تعديل طارئ (تأخرت / ظرف مفاجئ) 🔄 تعديل البيانات 🌅 بداية يوم جديد 0 🔥 أيام متتالية 0 ⭐ نقاط 0 ✅ مهام مكتملة 0 📖 صفحات قرآن 🏆 الإنجازات 🎁 مكافآت عائلية ➕ إضافة مكافأة 📈 آخر 7 أيام 📤 مشاركة إنجازي 🗑️ حذف كل البيانات 📱 تحميل التطبيق حمّل نسخة من التطبيق تشتغل على تليفونك أو كمبيوترك. 🤖 Android يعمل على كل أجهزة أندرويد ⬇️ تحميل APK الحجم: ~5 MB · بدون إعلانات 💻 Windows Windows 10/11 ⬇️ تحميل HTA 📖 طريقة التثبيت 🤖 على أندرويد: حمّل ملف yawmi.apk افتح الملف من مدير الملفات اسمح بـ \"تثبيت من مصادر غير معروفة\" اضغط تثبيت افتح التطبيق واستمتع 🎉 💻 على ويندوز: حمّل ملف app.hta دوس عليه مرتين هيفتح كتطبيق عادي 🎉 ✏️ الإدخال 📅 الجدول ⚽ التمارين 📖 القرآن 📊 إحصائيات 🍅 وقت التركيز 25:00 ⏸️ إيقاف ✖️ إغلاق 🔇 صامت 🌧️ مطر 🌲 غابة 🌊 أمواج 🎉 حسناً",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/features.html",
+   "title": "✨ المميزات - يومي",
+   "description": "مميزات تطبيق يومي - منظّم الطالب الرياضي الذكي",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية المميزات ✨ كل المميزات اكتشف كل اللي يقدمه تطبيق يومي — من توليد الجدول الذكي، للتمارين المتخصصة، لحفظ القرآن، وأكتر 🎯 الأساسيات المميزات الأساسية الأدوات اللي بتخلي يومك منظم ومتوازن 🎯 توليد الجدول الذكي في ثواني واحدة إدخال وقت الاستيقاظ وأوقات المدرسة إضافة الواجبات مع مواعيد التسليم تحديد وقت ومدة التدريب الرياضي جدول متوازن يحترم أولوياتك ضمان 9 ساعات نوم كافية 📖 الحفظ القرآني 114 سورة كاملة تقسيم ذكي: مراجعة قريبة، بعيدة، وحفظ جديد 114 سورة من CDN موثوق 10 قراء مشهورين للاستماع تلاوة آية بآية خطة حفظ مخصصة ⚽ التمارين الرياضية 18 تمرين مخصص 6 تمارين رشاقة (Agility) 6 تمارين قوة عضلية (Strength) 6 تمارين تحمل (Endurance) خطوات تفصيلية لكل تمرين عرض توضيحي متحرك 🍅 Pomodoro Timer تركيز 25/5 25 دقيقة تركيز / 5 دقائق راحة دائرة تقدم متحركة 4 أصوات محيطة (مطر، غابة، أمواج، صامت) إشعارات ذكية تتبع عدد الجلسات 🏆 نظام التحفيز 27 شارة +10 نقاط لكل مهمة مكتملة 27 شارة في 5 فئات Streak للأيام المتتالية مكافآت أسرية قابلة للتخصيص مشاركة الإنجاز 🌤️ الطقس الذكي مخصص لموقعك قراءة تلقائية لحالة الجو اقتراح تمارين منزلية لو مطر تحذيرات من الحرارة العالية نصائح للتسخين في الجو البارد يعتمد على Open-Meteo API 😊 الطاقة والمزاج تعديل تلقائي 3 مستويات: عالي، متوسط، منخفض تعديل مدة المذاكرة ضبط صعوبة التمارين تعديل حجم حفظ القرآن حماية من الإرهاق 🏖️ وضع الإجازة Weekend Mode إلغاء المدرسة تلقائياً زيادة وقت الرياضة (× 1.2) وقت أطول للترفيه حفظ قرآن مضاعف يوم مريح ومتوازن 🤖 التعديل الطارئ AI Adjust إعادة ترتيب المه",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/table_creator.html",
+   "title": "🎨 صانع الجداول - يومي",
+   "description": "صانع الجداول - أنشئ جدولك بنفسك",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية صانع الجداول 🎨 صانع الجداول أنشئ جدولك المخصص — يدوياً أو من قوالب جاهزة 🔨 إنشاء يدوي 📋 قوالب جاهزة 👁️ معاينة 💾 تصدير ⚙️ إعدادات الجدول 📅 اسم الجدول 🕐 وقت البداية 🕐 وقت النهاية 📅 الأيام كل الأيام أيام الأسبوع نهاية الأسبوع مخصص 🎨 لون الجدول ➕ إضافة مهمة 📝 اسم المهمة 🕐 من الساعة 🕐 إلى الساعة 🏷️ الفئة 📚 دراسة 📖 قرآن ⚽ رياضة 🏫 مدرسة 🍽️ وجبة 😴 نوم 📌 أخرى 📄 ملاحظات (اختياري) ➕ إضافة المهمة 📋 المهام المضافة 0 مهمة 0 دقيقة 0 ساعة 📝 ما فيش مهام لسه. ابدأ بإضافة مهام! 🗑️ حذف الكل 💾 حفظ الجدول 📋 اختر قالب جاهز 📚 يوم دراسي عادي جدول مثالي لأيام الأسبوع — مذاكرة + رياضة + قرآن 🏖️ يوم إجازة بدون مدرسة — رياضة أطول وترفيه وحفظ قرآن ⚽ يوم رياضي مكثف تركيز على التدريب واللياقة مع الحد الأدنى من الدراسة 📖 يوم امتحان تركيز كامل على المذاكرة والمراجعة 🕌 يوم قرآني حفظ ومراجعة قرآنية مكثفة ✨ من الصفر ابدأ بجدول فاضي وأضف مهامك بنفسك 👁️ معاينة الجدول 👀 ما فيش مهام لسه. ارجع لـ \"إنشاء يدوي\" وأضف مهامك. 💾 تصدير الجدول اختر الصيغة اللي تناسبك — تقدر تستخدم الجدول في تطبيق يومي أو تشاركه مع أصدقائك. 📄 تصدير JSON 📝 تصدير نصي 🖨️ طباعة 📥 استيراد جدول تقدر تستورد جدول من ملف JSON محفوظ مسبقاً. 🔗 حفظ في تطبيق يومي الجدول ده هيتحفظ في التطبيق مباشرة وهيبقى جاهز للاستخدام. ⚡ حفظ في التطبيق الآن ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/test.html",
+   "title": "🧪 صفحة الاختبار - يومي",
+   "description": "صفحة اختبار التطبيق - تحقق من أن كل حاجة شغالة",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية اختبار 🧪 صفحة الاختبار تحقق من أن كل حاجة شغالة صح — ملفات، APIs، متصفح ⏸️ جاهز للاختبار اضغط \"تشغيل كل الاختبارات\" للبدء 0 ✅ نجح 0 ❌ فشل 0 ⚠️ تحذير 0 📊 الإجمالي ▶️ تشغيل كل الاختبارات 🔄 إعادة تعيين 📥 تحميل التقرير 🌐 البيئة والمتصفح 0/0 📁 الملفات والموارد 0/0 🔌 APIs الخارجية 0/0 ⚙️ المميزات 0/0 📋 سجل الاختبار 🗑️ مسح [جاهز] اضغط \"تشغيل كل الاختبارات\" للبدء --:--:-- 📊 ملخص النتائج الفئة نجح فشل تحذير الحالة 🌐 البيئة — — — لم يُختبر 📁 الملفات — — — لم يُختبر 🔌 APIs — — — لم يُختبر ⚙️ المميزات — — — لم يُختبر ⚽ يومي منظّم الطالب الرياضي الذكي التطبيق افتح التطبيق المميزات طريقة الاستخدام التحميل المصادر GitHub API صانع الجداول اختبار عن التطبيق من نحن سياسة الخصوصية شروط الاستخدام الترخيص © 2025 يومي — MIT License صُنع بحب للطلاب الرياضيين ⚽📚",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/yawmi/html/api.html",
+   "title": "🔌 API - يومي",
+   "description": "توثيق API تطبيق يومي - كل الـ endpoints والطرق",
+   "text": "⚽ يومي المميزات طريقة الاستخدام القرآن التمارين عن التطبيق 🚀 افتح التطبيق الرئيسية API 🔌 توثيق API كل الـ endpoints المتاحة في تطبيق يومي — Flask REST API 💡 عن الـ API تطبيق يومي بيوفّر Flask REST API كامل يقدر يشتغل بشكل مستقل أو بالتوازي مع الواجهة. كل الردود بصيغة JSON، وموحّدة، ومش محتاجة توثيق. 🌐 Base URL http://localhost:5000/api 📋 نسخ ❤️ Health 👤 User 📅 Schedule ⚽ Workouts 📖 Quran 🌤️ Weather 🏆 Badges 🎁 Rewards 📊 Stats 💾 Backup ❤️ Health Check 1 endpoint فحص حالة السيرفر — يُستخدم عادةً من قِبل أدوات المراقبة. GET /health يرجع حالة السيرفر والإصدار. Response 📋 نسخ { \"success\" : true , \"data\" : { \"status\" : \"healthy\" , \"version\" : \"4.0.0\" , \"surahs_loaded\" : 114 } } 200 OK 👤 User API 6 endpoints إدارة بيانات المستخدم والإعدادات والإحصائيات. GET /api/user جلب بيانات المستخدم. POST /api/user تحديث بيانات المستخدم (name, age, gender, height, weight). Request Body 📋 نسخ { \"name\" : \"حازم\" , \"age\" : 13 , \"gender\" : \"male\" } GET /api/user/settings جلب الإعدادات (darkMode, sound, weekend...). PUT /api/user/settings تحديث الإعدادات. GET /api/user/stats جلب الإحصائيات (نقاط، Streak، مهام...). POST /api/user/stats تحديث الإحصائيات (زيادة نقاط/مهام/تمرين). 📅 Schedule API 4 endpoints إدارة الجدول اليومي — الحفظ، والتوليد، والتعديل. GET /api/schedule جلب الجدول الحالي. POST /api/schedule حفظ جدول جديد (استبدال الحالي). POST /api/schedule/generate توليد جدول تلقائياً بناءً على المدخلات. Request Body 📋 نسخ { \"wakeUp\" : \"06:00\" , \"schoolStart\" : \"07:00\" , \"schoolEnd\" : \"14:30\" , \"trainin",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/The-WebLang/docs.html",
+   "title": "WebLang Docs · BTW · STW · MTWC",
+   "description": "",
+   "text": "Web Lang Home Docs IDE Creator Quick Start BTW STW MTWC New in v1.1 All 10 languages How they connect Examples Cheat Sheet Common Mistakes WebLang Documentation v1.1 · A simple, readable web language that replaces HTML, CSS and JavaScript with 3 clean file types. 🚀 Quick Start A full interactive page in 3 tiny files: # page.btw link web.stw link web.mtwc title : My App t.1 \"Welcome\" [id:1] btn \"Dark Mode\" [id:2] img: photo.jpg # web.stw body([t.a:center],[f.f:Times],[c:white],[bg:black]) # web.mtwc btn.id = 2 , connect to 'page.btw': action(Dark) inclick btn: if (Dark) == true: (Dark) == false theme light else (Dark) == true theme dark 📄 BTW · Base Text Web Extension: .btw · Replaces: HTML · Purpose: structure and content of a web page. Page Tags Tag What it's for Example title Page title (tab name) title : My Page link Connect STW / MTWC files link web.stw meta Page info meta author : Ali icon Browser tab icon icon: logo.png Text Tags Tag What it's for Example t.1 – t.6 Headings (big → small) t.1 \"Welcome\" p Paragraph p \"Some words\" b Bold b \"important\" i Italic i \"note\" u Underline u \"text\" s Strikethrough s \"old\" code Code snippet code \"print('hi')\" quote Blockquote quote \"words\" mark Highlight mark \"highlight\" small Small text small \"fine print\" Link Tags Tag What it's for Example a Hyperlink. The address (HTML href ) can be written three ways a \"Google\" -> https://google.com a \"Google\" href=\"https://google.com\" a \"Google\" [href:https://google.com] anchor Jump to section ",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/The-WebLang/IDE.html",
+   "title": "WebLang IDE · all 10 languages",
+   "description": "",
+   "text": "Web Lang IDE Home Docs Creator Open files Convert ▶ Run link web.stw link web.mtwc title : My App t.1 \"Welcome to WebLang\" [id:1] p \"This page was rendered from BTW, STW and MTWC.\" btn \"Dark Mode\" [id:2] line row { card { t.2 \"Fast\" } card { t.2 \"Simple\" } card { t.2 \"Fun\" } } body([t.a:center],[f.f:Arial],[c:#1a1d2e],[bg:#f4f6ff]) btn([bg:#7c5cff],[c:white],[p:12px],[b.r:8px]) card([bg:white],[b.r:12px],[p:16px],[sh:0 4px 14px rgba(0,0,0,0.08)]) btn.id = 2 , connect to 'page.btw': action(Dark) inclick btn: if (Dark) == true: (Dark) == false theme light else (Dark) == true theme dark PREVIEW Converted files Back to editor Experimental subset. Check compiler warnings below. Download all three files into the same folder, then open the exported index.html. These outputs are separate from this IDE site. Links to .btw pages become .html links: convert each page and save it under that name (for example page2.html). index.html style.css script.js Download index.html Download all 3 files",
+   "found": "link"
+  },
+  {
+   "url": "https://hazemyt55.github.io/The-WebLang/Creator.html",
+   "title": "The Creator · WebLang",
+   "description": "",
+   "text": "Web Lang Home Docs IDE Creator H Hazem Full-Stack Developer · Programmer · Tech Creator The creator of WebLang. I build websites, applications and tools that solve real problems, and I enjoy turning ideas into working projects. WebLang started from one question: what if making a web page was as easy as writing three small files? GitHub · HazemYT55 Portfolio Why WebLang? The web runs on three languages, and every beginner has to learn all three at once. WebLang is an experimental prototype that reimagines them with one simple idea per file: BTW for structure, STW for style, and MTWC for logic. Short tags, clean syntax, learn it in minutes. Tech Stack Python HTML CSS JavaScript React Supabase More Projects Check out my other work on GitHub , including Emaar Tools , a suite of 15 productivity web apps, and MiniTerm , a customizable terminal simulator in Python. WebLang v1.0 · Experimental prototype · Made by Hazem · GitHub",
+   "found": "link"
+  }
+ ]
+}

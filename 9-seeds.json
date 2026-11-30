@@ -1,0 +1,24 @@
+{
+ "seeds": [
+  "https://hazemyt55.github.io/Lazem-Browser/",
+  "https://hazemyt55.github.io/The-Lazem-IDE/",
+  "https://hazemyt55.github.io/IFW/",
+  "https://hazemyt55.github.io/Dev-Guide/",
+  "https://hazemyt55.github.io/yawmi/",
+  "https://hazemyt55.github.io/Frontend-h/",
+  "https://hazemyt55.github.io/Get-Services/",
+  "https://hazemyt55.github.io/Dream-be-real/",
+  "https://hazemyt55.github.io/Projects-Public/",
+  "https://hazemyt55.github.io/Build-it-for-free/",
+  "https://hazemyt55.github.io/RoadMap/",
+  "https://hazemyt55.github.io/Side-Quest-Arabi/",
+  "https://hazemyt55.github.io/Be-A-Dev-By-Hazem/",
+  "https://hazemyt55.github.io/Courses-by-Ai-for-free/",
+  "https://hazemyt55.github.io/The-WebLang/"
+ ],
+ "block": [
+  "My-Additions"
+ ],
+ "max_pages": 150,
+ "delay_seconds": 1.0
+}

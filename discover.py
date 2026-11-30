@@ -114,10 +114,37 @@ def discover(cfg, fetch=None, now=time.time, sleep=time.sleep, log=print):
             "added_count": len(added), "skipped_count": len(skipped), "unvisited_in_queue": len(left), "unvisited_seed_count": len(unvisited_seeds), "seed_results": seeds_log,
             "pages_per_host": per_host, "added": added, "skipped": skipped}
 
+def print_report(rep):
+    """Readable summary for the Actions log (the full JSON is still written to the artifact)."""
+    from collections import Counter, defaultdict
+    P = lambda *x: print(*x, flush=True)
+    P("=== REPORT SUMMARY ===")
+    P("stop_reason:", rep["stop_reason"], "| elapsed_seconds:", rep["elapsed_seconds"], "| limit:", rep["max_seconds"])
+    P("added pages:", rep["added_count"], "| distinct sites added:", len(rep["pages_per_host"]), "| skipped urls:", rep["skipped_count"], "| unvisited in queue:", rep["unvisited_in_queue"], "| unvisited seeds:", rep["unvisited_seed_count"])
+    P("--- seeds by status ---")
+    by = defaultdict(list)
+    for x in rep["seed_results"]: by[x["status"]].append(x["seed"])
+    for k in sorted(by): P("%s (%d): %s" % (k, len(by[k]), ", ".join(by[k])))
+    P("--- skipped by category / reason ---")
+    c = Counter((x["category"], x["reason"]) for x in rep["skipped"])
+    for (cat, why), n in sorted(c.items(), key=lambda t: (-t[1], t[0])): P("%5d  %s | %s" % (n, cat, why))
+    P("--- skipped urls (first 5 per reason) ---")
+    shown = Counter()
+    for x in rep["skipped"]:
+        k = (x["category"], x["reason"])
+        if shown[k] < 5: shown[k] += 1; P("  [%s | %s] %s" % (x["category"], x["reason"], x["url"]))
+    P("--- added pages per site ---")
+    for h, n in sorted(rep["pages_per_host"].items(), key=lambda t: -t[1]): P("%4d  %s" % (n, h))
+    P("=== END SUMMARY ===")
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--config", default="discovery.json"); ap.add_argument("--out", default="discovery-report.json")
+    ap.add_argument("--max-seconds", type=float, default=None)
     a = ap.parse_args(); cfg = json.load(open(a.config, encoding="utf-8"))
+    if a.max_seconds is not None: cfg["max_seconds"] = a.max_seconds
+    if cfg.get("max_seconds", 300) > 3600: sys.exit("refusing runs over 3600 s without a fresh approval")
     if not cfg.get("seeds"): sys.exit("no seeds in config")
     rep = discover(cfg)
     json.dump(rep, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print_report(rep)
     print("stop:", rep["stop_reason"], "| seconds:", rep["elapsed_seconds"], "| added:", rep["added_count"], "| skipped:", rep["skipped_count"])

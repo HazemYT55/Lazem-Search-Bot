@@ -18,10 +18,11 @@ class Page(HTMLParser):
     def __init__(s):
         super().__init__(convert_charrefs=True)
         s.title = ""; s.desc = ""; s.links = []; s.text = []; s.noindex = False
-        s.nofollow = False; s._in_title = False; s._skip = 0
+        s.nofollow = False; s._in_title = False; s._skip = 0; s._in_p = 0; s.ptext = []; s._title_done = False
     def handle_starttag(s, tag, a):
         a = dict(a)
-        if tag == "title": s._in_title = True
+        if tag == "title" and not s._skip and not s._title_done: s._in_title = True
+        if tag == "p": s._in_p += 1
         if tag in ("script", "style", "noscript", "svg", "template"): s._skip += 1
         if tag == "meta":
             n = (a.get("name") or "").lower(); c = a.get("content") or ""
@@ -32,16 +33,19 @@ class Page(HTMLParser):
         if tag == "a" and a.get("href"):
             if "nofollow" not in (a.get("rel") or "").lower(): s.links.append(a["href"])
     def handle_endtag(s, tag):
-        if tag == "title": s._in_title = False
+        if tag == "title" and s._in_title: s._in_title = False; s._title_done = True
+        if tag == "p" and s._in_p: s._in_p -= 1
         if tag in ("script", "style", "noscript", "svg", "template") and s._skip: s._skip -= 1
     def handle_data(s, d):
         if s._in_title: s.title += d
-        elif not s._skip and d.strip(): s.text.append(d.strip())
+        elif not s._skip and d.strip():
+            s.text.append(d.strip())
+            if s._in_p: s.ptext.append(d.strip())
 
 def norm(url):
     u = urllib.parse.urldefrag(url)[0]
     p = urllib.parse.urlsplit(u)
-    path = p.path or "/"
+    path = urllib.parse.quote(p.path or "/", safe="/%:@!$&'()*+,;=~-._")   # Arabic etc. paths: always percent-encoded
     if path.endswith("/index.html"): path = path[:-len("index.html")]
     return urllib.parse.urlunsplit((p.scheme.lower(), p.netloc.lower(), path, p.query, ""))
 
@@ -131,6 +135,15 @@ RETRY_CODES = (0, 429, 500, 502, 503, 504)
 def crawl(cfg, fetch=None, sleep=time.sleep, log=print):
     seeds = [norm(s) for s in cfg["seeds"]]
     scopes = [scope_of(s) for s in seeds]
+    # External sites (opt-in, explicit). Each entry: urls (seed pages), path_prefix (the only part of the host
+    # that may be crawled), max_pages (hard cap for that host), follow (false = seed pages only, no link following).
+    ext = {}   # host -> settings
+    for e in cfg.get("external", []):
+        us = [norm(u) for u in e["urls"]]; p = urllib.parse.urlsplit(us[0]); host = p.netloc.lower()
+        ext[host] = {"cap": int(e.get("max_pages", len(us))), "follow": bool(e.get("follow", False)),
+                     "license": e.get("license", ""), "license_url": e.get("license_url", ""), "attribution": e.get("attribution", ""), "n": 0}
+        for u in us: seeds.append(u)
+        scopes.append((p.scheme, host, e.get("path_prefix", p.path)))
     block = cfg.get("block", []); maxp = int(cfg.get("max_pages", 200)); delay = float(cfg.get("delay_seconds", 1.0))
     allow_private = bool(cfg.get("allow_private", False))
     robots = Robots(UA)
@@ -153,6 +166,8 @@ def crawl(cfg, fetch=None, sleep=time.sleep, log=print):
         if not in_scope(url, scopes): skipped.append((url, "out of scope")); continue
         if not robots.allowed(url, fetch): skipped.append((url, "robots.txt")); continue
         host = urllib.parse.urlsplit(url).netloc
+        X = ext.get(host.lower())
+        if X and X["n"] >= X["cap"]: skipped.append((url, "host cap")); continue
         wait = max(delay, robots.delay(url)) - (time.time() - last.get(host, 0))
         if wait > 0: sleep(wait)
         code, body = fetch(url); last[host] = time.time()
@@ -161,22 +176,26 @@ def crawl(cfg, fetch=None, sleep=time.sleep, log=print):
             tries += 1; sleep(5 * tries); code, body = fetch(url); last[host] = time.time()
         if code != 200 or body is None: skipped.append((url, "http %s / not html" % code)); continue
         p = Page(); p.feed(body.decode("utf-8", "replace"))
-        if not p.nofollow:
+        if not p.nofollow and (not X or X["follow"]):
             for h in p.links:
                 if h.startswith(("mailto:", "tel:", "javascript:")): continue
                 queue.append(urllib.parse.urljoin(url, h))
         if p.noindex: skipped.append((url, "meta noindex")); continue
-        text = re.sub(r"\s+", " ", " ".join(p.text)).strip()
+        ptxt = re.sub(r"\s+", " ", " ".join(p.ptext)).strip()   # prefer real paragraph text over menus/navigation
+        text = ptxt if len(ptxt) >= 120 else re.sub(r"\s+", " ", " ".join(p.text)).strip()
         sig = (p.title.strip(), text[:500])
         if sig in sigs: skipped.append((url, "duplicate of another page")); continue
         sigs.add(sig)
-        pages.append({"url": url, "title": re.sub(r"\s+", " ", p.title).strip() or url,
+        if X: X["n"] += 1
+        pages.append({"url": url, **({"external": True, "license": X["license"], "license_url": X["license_url"], "attribution": X["attribution"]} if X else {}), "title": re.sub(r"\s+", " ", p.title).strip() or url,
                       "description": p.desc[:300], "text": text[:1500], "found": "seed" if url in seed_set else "link"})
         log("indexed", url)
     return {"bot": UA, "generated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             "seeds": seeds, "seed_count": len(seeds),
             "page_count": len(pages), "seed_pages": sum(p["found"] == "seed" for p in pages),
             "discovered_by_links": sum(p["found"] == "link" for p in pages),
+            "external_pages": sum(bool(p.get("external")) for p in pages),
+            "domains": sorted({urllib.parse.urlsplit(p["url"]).netloc for p in pages}),
             "seeds_not_indexed": [u for u, why in skipped if u in seed_set], "pages": pages}, skipped
 
 if __name__ == "__main__":

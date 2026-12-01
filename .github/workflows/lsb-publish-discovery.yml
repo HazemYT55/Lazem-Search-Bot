@@ -1,0 +1,51 @@
+# Manual only, no schedule. Takes the pages from the finished discovery run #4 (artifact discovery-report),
+# merges them into lsb-index.json (existing pages kept), asks GitHub Pages for a build,
+# then checks the live site serves exactly the committed index. No crawling happens here.
+name: Lazem publish discovery results (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Discovery run id to publish'
+        default: '46619406132'
+permissions:
+  contents: write
+  pages: write
+  actions: read
+concurrency:
+  group: lsb-crawl
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the discovery report of the chosen run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download "${{ inputs.run_id }}" --name discovery-report --dir report
+      - name: Merge into the index
+        run: python3 publish_discovery.py report/discovery-report.json lsb-index.json
+      - name: Commit index
+        run: |
+          git config user.name "lazem-search-bot"
+          git config user.email "lazem-search-bot@users.noreply.github.com"
+          git add lsb-index.json
+          git commit -m "Publish discovery run ${{ inputs.run_id }} into the index"
+          git push
+      - name: Ask Pages for a build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: Check the live site serves the committed index
+        run: |
+          want=$(python3 -c "import json;d=json.load(open('lsb-index.json'));print(d['generated'],d['page_count'])")
+          url="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/lsb-index.json"
+          for i in $(seq 1 24); do
+            got=$(curl -fsS "$url?cb=$(date +%s)" | python3 -c "import json,sys;d=json.load(sys.stdin);print(d['generated'],d['page_count'])" || true)
+            echo "try $i: live='$got' committed='$want'"
+            if [ "$got" = "$want" ]; then echo "Live site matches the committed index."; exit 0; fi
+            sleep 10
+          done
+          echo "Live site did not match within 4 minutes"; exit 1

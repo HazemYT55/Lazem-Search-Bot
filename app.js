@@ -184,7 +184,7 @@ async function lazemIndex(q) {
       if (s) hit++; sc += s;
     }
     if (hit === words.length) out.push({ sc, title: p.title, url: p.url,
-      text: cut(p.description || p.text || '', 220), ext: p.external ? { who: p.attribution, lic: p.license, url: p.license_url } : null });
+      text: cut(p.description || p.text || '', 220), ext: p.external ? { who: p.attribution, lic: p.license, url: p.license_url } : p.discovered ? { disc: true, who: p.host } : null });
   }
   return out.sort((x, y) => y.sc - x.sc).slice(0, 15);
 }
@@ -247,11 +247,14 @@ async function renderSearch() {
       body.append(h, u, p);
       if (r.ext) {
         const e = document.createElement('small'); e.dir = 'auto'; e.className = 'ext';
+        if (r.ext.disc) { e.append('موقع خارجي · ' + r.ext.who + ' · نتيجة من الزحف التجريبي · مقتطف قصير، والصفحة الأصلية عند الضغط'); body.appendChild(e); }
+        else {
         e.append('موقع خارجي · ' + r.ext.who + ' · ');
         const l = document.createElement('a'); l.href = r.ext.url; l.target = '_blank'; l.rel = 'noopener'; l.textContent = r.ext.lic;
         l.onclick = ev => ev.stopPropagation(); e.appendChild(l);
         e.append(' · مقتطف مقصوص ومعدّل من النص الأصلي، والصفحة الأصلية عند الضغط');
         body.appendChild(e);
+        }
       }
       a.appendChild(body);
       a.onclick = () => { if (r.article) { t.article = r.article; save(); renderSearch(); } else window.open(r.url, '_blank', 'noopener'); };
